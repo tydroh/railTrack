@@ -1,0 +1,61 @@
+{
+  "name": "railtrack-ua",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx scripts/start-local.ts --dev",
+    "dev:workers": "tsx scripts/start-local.ts --dev --workers",
+    "dev:web": "next dev --turbopack",
+    "build": "prisma generate && next build",
+    "start": "tsx scripts/start-local.ts",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:push": "prisma db push",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:studio": "prisma studio",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "data:import": "tsx scripts/import-official.ts",
+    "delays:setup": "tsx scripts/setup-delay-history.ts",
+    "delays:collect": "tsx scripts/collect-delays.ts",
+    "notifications:setup": "tsx scripts/setup-notifications.ts",
+    "notifications:collect": "tsx scripts/collect-notifications.ts",
+    "data:sync": "tsx scripts/sync-timetables.ts --once",
+    "data:watch": "tsx scripts/sync-timetables.ts"
+  },
+  "dependencies": {
+    "@neondatabase/auth": "^0.6.0-beta",
+    "@prisma/client": "^6.19.0",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "^3.2.0",
+    "dotenv": "^16.5.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "next": "^16.4.6",
+    "papaparse": "^5.5.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-leaflet": "^5.0.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.18",
+    "@types/node": "^22.15.0",
+    "@types/papaparse": "^5.3.16",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.0",
+    "prisma": "^6.19.0",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.0"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  }
+}

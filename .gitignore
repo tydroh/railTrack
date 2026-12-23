@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+*.log
+coverage
+.vercel
+*.tsbuildinfo
+.DS_Store
+
+/data/official-cache/
+
+design-backups/
+__pycache__/
