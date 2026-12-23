@@ -1,0 +1,17 @@
+node_modules
+.next
+.env
+.env.local
+*.log
+coverage
+.vercel
+*.tsbuildinfo
+.DS_Store
+
+/data/official-cache/
+
+UPDATE_UA.md
+AGENTS.md
+design-backups/
+__pycache__/
+*.prompt.txt

@@ -1,0 +1,4718 @@
+{
+  "sourceUrl": "https://swrailway.gov.ua/timetable/eltrain3-3/",
+  "checkedAt": "2026-11-09T18:49:24.043847+00:00",
+  "requested": 785,
+  "points": [
+    {
+      "id": "uz-station-2063",
+      "latitude": 50.6286171,
+      "longitude": 26.2387035,
+      "name": "Рівне"
+    },
+    {
+      "id": "uz-station-2214",
+      "latitude": 49.4632223,
+      "longitude": 23.0554533,
+      "name": "Кар'єр 83 км"
+    },
+    {
+      "id": "uz-station-228",
+      "latitude": 49.416223,
+      "longitude": 27.0096156,
+      "name": "Хмельницький"
+    },
+    {
+      "id": "uz-station-230",
+      "latitude": 49.442871,
+      "longitude": 26.9296625,
+      "name": "Гречани"
+    },
+    {
+      "id": "uz-station-293",
+      "latitude": 49.5322448,
+      "longitude": 26.2084304,
+      "name": "Волочиськ"
+    },
+    {
+      "id": "uz-station-310",
+      "latitude": 50.9846132,
+      "longitude": 28.6131438,
+      "name": "Коростень"
+    },
+    {
+      "id": "uz-station-3344",
+      "latitude": 50.8293066,
+      "longitude": 24.0881681,
+      "name": "27 КМ"
+    },
+    {
+      "id": "uz-station-3346",
+      "latitude": 49.8372524,
+      "longitude": 23.9547158,
+      "name": "5-й Парк"
+    },
+    {
+      "id": "uz-station-3347",
+      "latitude": 50.741667,
+      "longitude": 25.368056,
+      "name": "Автозавод"
+    },
+    {
+      "id": "uz-station-3348",
+      "latitude": 49.5511683,
+      "longitude": 25.8106427,
+      "name": "Ангелівка"
+    },
+    {
+      "id": "uz-station-3349",
+      "latitude": 51.3114377,
+      "longitude": 26.3030046,
+      "name": "Антонівка"
+    },
+    {
+      "id": "uz-station-3350",
+      "latitude": 49.8259741,
+      "longitude": 23.2036552,
+      "name": "Арламівська Воля"
+    },
+    {
+      "id": "uz-station-3351",
+      "latitude": 50.7793873,
+      "longitude": 25.6125092,
+      "name": "Арматнюв"
+    },
+    {
+      "id": "uz-station-3355",
+      "latitude": 49.8009785,
+      "longitude": 25.9631696,
+      "name": "Білка"
+    },
+    {
+      "id": "uz-station-3356",
+      "latitude": 49.3898267,
+      "longitude": 23.9423511,
+      "name": "Більче"
+    },
+    {
+      "id": "uz-station-3357",
+      "latitude": 49.5308334,
+      "longitude": 25.7552394,
+      "name": "Бірки-Великі"
+    },
+    {
+      "id": "uz-station-3358",
+      "latitude": 50.9579789,
+      "longitude": 25.1964042,
+      "name": "Бірок"
+    },
+    {
+      "id": "uz-station-3360",
+      "latitude": 49.793012,
+      "longitude": 23.4782124,
+      "name": "Бар"
+    },
+    {
+      "id": "uz-station-3361",
+      "latitude": 48.3680972,
+      "longitude": 22.4900635,
+      "name": "Баркасово"
+    },
+    {
+      "id": "uz-station-3362",
+      "latitude": 50.5954274,
+      "longitude": 26.2341756,
+      "name": "Басів Кут"
+    },
+    {
+      "id": "uz-station-3363",
+      "latitude": 49.8644772,
+      "longitude": 23.9694107,
+      "name": "Батарівка"
+    },
+    {
+      "id": "uz-station-3364",
+      "latitude": 48.3614679,
+      "longitude": 22.385947,
+      "name": "Батьово-Пас."
+    },
+    {
+      "id": "uz-station-3365",
+      "latitude": 48.0034831,
+      "longitude": 23.6625389,
+      "name": "Бедевля"
+    },
+    {
+      "id": "uz-station-3368",
+      "latitude": 49.0423972,
+      "longitude": 22.8879118,
+      "name": "Беньова"
+    },
+    {
+      "id": "uz-station-3369",
+      "latitude": 48.2030717,
+      "longitude": 22.6302428,
+      "name": "Берегове"
+    },
+    {
+      "id": "uz-station-3370",
+      "latitude": 49.8291639,
+      "longitude": 26.0039135,
+      "name": "Бережанка"
+    },
+    {
+      "id": "uz-station-3371",
+      "latitude": 49.4908587,
+      "longitude": 25.6050025,
+      "name": "Березовиця-Остр."
+    },
+    {
+      "id": "uz-station-3372",
+      "latitude": 48.7627013,
+      "longitude": 23.3272686,
+      "name": "Бескид"
+    },
+    {
+      "id": "uz-station-3373",
+      "latitude": 49.5538647,
+      "longitude": 23.1604591,
+      "name": "Бісковичі"
+    },
+    {
+      "id": "uz-station-3374",
+      "latitude": 48.905708,
+      "longitude": 24.730368,
+      "name": "Бистриця"
+    },
+    {
+      "id": "uz-station-3375",
+      "latitude": 50.5114207,
+      "longitude": 26.2610686,
+      "name": "142 КМ"
+    },
+    {
+      "id": "uz-station-3378",
+      "latitude": 49.5493431,
+      "longitude": 26.0210904,
+      "name": "Богданівка-Кам."
+    },
+    {
+      "id": "uz-station-3379",
+      "latitude": 49.035179,
+      "longitude": 24.524429,
+      "name": "Боднарів"
+    },
+    {
+      "id": "uz-station-3380",
+      "latitude": 49.9581426,
+      "longitude": 23.5672324,
+      "name": "Бодрість"
+    },
+    {
+      "id": "uz-station-3381",
+      "latitude": 49.0632275,
+      "longitude": 23.8721513,
+      "name": "Болехів"
+    },
+    {
+      "id": "uz-station-3382",
+      "latitude": 49.335791,
+      "longitude": 23.5927207,
+      "name": "Болехівці"
+    },
+    {
+      "id": "uz-station-3383",
+      "latitude": 49.5951238,
+      "longitude": 22.8265257,
+      "name": "Боневичі"
+    },
+    {
+      "id": "uz-station-3384",
+      "latitude": 48.1645591,
+      "longitude": 22.7193486,
+      "name": "Боржава"
+    },
+    {
+      "id": "uz-station-3385",
+      "latitude": 49.4964134,
+      "longitude": 24.2192866,
+      "name": "Бориничі"
+    },
+    {
+      "id": "uz-station-3387",
+      "latitude": 49.3819487,
+      "longitude": 24.2453205,
+      "name": "Бородчиці"
+    },
+    {
+      "id": "uz-station-3388",
+      "latitude": 48.1304369,
+      "longitude": 23.3575773,
+      "name": "Боронява"
+    },
+    {
+      "id": "uz-station-3389",
+      "latitude": 49.3444042,
+      "longitude": 24.295446,
+      "name": "Бортники"
+    },
+    {
+      "id": "uz-station-3391",
+      "latitude": 49.6595028,
+      "longitude": 22.8237748,
+      "name": "Борщовичі"
+    },
+    {
+      "id": "uz-station-3392",
+      "latitude": 49.8604747,
+      "longitude": 24.2563842,
+      "name": "Борщовичі"
+    },
+    {
+      "id": "uz-station-3394",
+      "latitude": 50.4091483,
+      "longitude": 24.7454721,
+      "name": "Брани"
+    },
+    {
+      "id": "uz-station-3395",
+      "latitude": 48.8231513,
+      "longitude": 24.7186062,
+      "name": "Братківці"
+    },
+    {
+      "id": "uz-station-3396",
+      "latitude": 49.7840212,
+      "longitude": 23.5869169,
+      "name": "Братковичі"
+    },
+    {
+      "id": "uz-station-3398",
+      "latitude": 50.074183,
+      "longitude": 25.140755,
+      "name": "Броди"
+    },
+    {
+      "id": "uz-station-3399",
+      "latitude": 49.0008397,
+      "longitude": 24.1946624,
+      "name": "Брошнів"
+    },
+    {
+      "id": "uz-station-3400",
+      "latitude": 49.9036629,
+      "longitude": 23.9392311,
+      "name": "Брюховичі"
+    },
+    {
+      "id": "uz-station-3401",
+      "latitude": 49.2599939,
+      "longitude": 24.494845,
+      "name": "Букачівці"
+    },
+    {
+      "id": "uz-station-3402",
+      "latitude": 49.2172712,
+      "longitude": 24.6475984,
+      "name": "Бурштин"
+    },
+    {
+      "id": "uz-station-3403",
+      "latitude": 49.3759275,
+      "longitude": 22.9961988,
+      "name": "Бусовисько"
+    },
+    {
+      "id": "uz-station-3404",
+      "latitude": 49.6790978,
+      "longitude": 24.1851139,
+      "name": "28 КМ (раніше Буцьків)"
+    },
+    {
+      "id": "uz-station-3405",
+      "latitude": 48.0561829,
+      "longitude": 23.4944878,
+      "name": "Буштино"
+    },
+    {
+      "id": "uz-station-3406",
+      "latitude": 49.2015603,
+      "longitude": 23.0485439,
+      "name": "Верхня Явора"
+    },
+    {
+      "id": "uz-station-3407",
+      "latitude": 51.0938523,
+      "longitude": 24.9672143,
+      "name": "Вівчинськ"
+    },
+    {
+      "id": "uz-station-3408",
+      "latitude": 49.024168,
+      "longitude": 24.468608,
+      "name": "Вістова"
+    },
+    {
+      "id": "uz-station-3409",
+      "latitude": 48.0236496,
+      "longitude": 25.9599828,
+      "name": "Вадул-Сірет"
+    },
+    {
+      "id": "uz-station-3410",
+      "latitude": 50.887222,
+      "longitude": 25.284167,
+      "name": "Валер'янівка"
+    },
+    {
+      "id": "uz-station-3412",
+      "latitude": 49.4830091,
+      "longitude": 23.107116,
+      "name": "Ваньовичі"
+    },
+    {
+      "id": "uz-station-3413",
+      "latitude": 48.1264947,
+      "longitude": 25.9359951,
+      "name": "Вапнярки"
+    },
+    {
+      "id": "uz-station-3416",
+      "latitude": 48.1704913,
+      "longitude": 22.6674739,
+      "name": "Велика Бахта"
+    },
+    {
+      "id": "uz-station-3417",
+      "latitude": 48.2417467,
+      "longitude": 22.5589941,
+      "name": "Велика Бийгань"
+    },
+    {
+      "id": "uz-station-3418",
+      "latitude": 48.193275,
+      "longitude": 23.1631971,
+      "name": "Велика Копаня"
+    },
+    {
+      "id": "uz-station-3419",
+      "latitude": 48.8982807,
+      "longitude": 22.4579609,
+      "name": "Великий Березний"
+    },
+    {
+      "id": "uz-station-3420",
+      "latitude": 48.2027393,
+      "longitude": 25.9076866,
+      "name": "Великий Кучурів"
+    },
+    {
+      "id": "uz-station-3421",
+      "latitude": 50.6594459,
+      "longitude": 26.2202454,
+      "name": "Великий Олексин"
+    },
+    {
+      "id": "uz-station-3422",
+      "latitude": 50.5206769,
+      "longitude": 24.9523416,
+      "name": "Венгрівка"
+    },
+    {
+      "id": "uz-station-3423",
+      "latitude": 50.2808198,
+      "longitude": 25.5957636,
+      "name": "Верба"
+    },
+    {
+      "id": "uz-station-3426",
+      "latitude": 49.3011452,
+      "longitude": 23.6630045,
+      "name": "Верхні Гаї"
+    },
+    {
+      "id": "uz-station-3427",
+      "latitude": 49.092156,
+      "longitude": 23.5883386,
+      "name": "Верхнє Синьовидне"
+    },
+    {
+      "id": "uz-station-3428",
+      "latitude": 50.8116138,
+      "longitude": 25.5178917,
+      "name": "Веснянка"
+    },
+    {
+      "id": "uz-station-3429",
+      "latitude": 50.7570384,
+      "longitude": 25.9897041,
+      "name": "Ветеранів"
+    },
+    {
+      "id": "uz-station-3430",
+      "latitude": 49.5605301,
+      "longitude": 24.2144997,
+      "name": "Вибранівка"
+    },
+    {
+      "id": "uz-station-3431",
+      "latitude": 49.0381698,
+      "longitude": 25.8605585,
+      "name": "Вигнанка"
+    },
+    {
+      "id": "uz-station-3432",
+      "latitude": 50.5843639,
+      "longitude": 25.1162715,
+      "name": "Вигуричі"
+    },
+    {
+      "id": "uz-station-3434",
+      "latitude": 48.4470687,
+      "longitude": 25.4255173,
+      "name": "Видинів"
+    },
+    {
+      "id": "uz-station-3437",
+      "latitude": 48.1171579,
+      "longitude": 22.8347189,
+      "name": "Вилок"
+    },
+    {
+      "id": "uz-station-3438",
+      "latitude": 48.134006,
+      "longitude": 23.027091,
+      "name": "Виноградів-Закарпатський"
+    },
+    {
+      "id": "uz-station-3440",
+      "latitude": 49.7915623,
+      "longitude": 25.9255598,
+      "name": "Вишгородок"
+    },
+    {
+      "id": "uz-station-3441",
+      "latitude": 48.6048254,
+      "longitude": 23.0828757,
+      "name": "Вовчий"
+    },
+    {
+      "id": "uz-station-3442",
+      "latitude": 49.7907402,
+      "longitude": 23.5424995,
+      "name": "Вовчухи"
+    },
+    {
+      "id": "uz-station-3443",
+      "latitude": 48.7136239,
+      "longitude": 23.1846342,
+      "name": "Воловець"
+    },
+    {
+      "id": "uz-station-3444",
+      "latitude": 50.8450483,
+      "longitude": 24.3351332,
+      "name": "Володимир"
+    },
+    {
+      "id": "uz-station-3446",
+      "latitude": 48.2052531,
+      "longitude": 25.9469965,
+      "name": "Волока"
+    },
+    {
+      "id": "uz-station-3447",
+      "latitude": 48.981857,
+      "longitude": 22.808333,
+      "name": "Волосянка-Закарп"
+    },
+    {
+      "id": "uz-station-3448",
+      "latitude": 50.1953861,
+      "longitude": 24.5246789,
+      "name": "Воля Холоївська"
+    },
+    {
+      "id": "uz-station-3449",
+      "latitude": 48.2794802,
+      "longitude": 24.508009,
+      "name": "Вороненко"
+    },
+    {
+      "id": "uz-station-3450",
+      "latitude": 48.293181,
+      "longitude": 24.564854,
+      "name": "Ворохта"
+    },
+    {
+      "id": "uz-station-3451",
+      "latitude": 48.7231459,
+      "longitude": 22.4419704,
+      "name": "Ворочово"
+    },
+    {
+      "id": "uz-station-3452",
+      "latitude": 49.5455091,
+      "longitude": 23.1098065,
+      "name": "Воютичі"
+    },
+    {
+      "id": "uz-station-3453",
+      "latitude": 50.2310299,
+      "longitude": 24.5662891,
+      "name": "Вузлове"
+    },
+    {
+      "id": "uz-station-3454",
+      "latitude": 49.1807121,
+      "longitude": 23.7193176,
+      "name": "Гірне"
+    },
+    {
+      "id": "uz-station-3455",
+      "latitude": 50.3544262,
+      "longitude": 24.2229153,
+      "name": "Гірник"
+    },
+    {
+      "id": "uz-station-3456",
+      "latitude": 49.5231713,
+      "longitude": 25.6800868,
+      "name": "Гаї Великі"
+    },
+    {
+      "id": "uz-station-3457",
+      "latitude": 50.1748677,
+      "longitude": 25.4278886,
+      "name": "68 км"
+    },
+    {
+      "id": "uz-station-3458",
+      "latitude": 49.0489986,
+      "longitude": 25.9021553,
+      "name": "Гадинківці"
+    },
+    {
+      "id": "uz-station-3459",
+      "latitude": 49.1370743,
+      "longitude": 24.7327084,
+      "name": "Галич"
+    },
+    {
+      "id": "uz-station-3460",
+      "latitude": 50.4611751,
+      "longitude": 24.8943498,
+      "name": "Галичини"
+    },
+    {
+      "id": "uz-station-3461",
+      "latitude": 48.581246,
+      "longitude": 25.286336,
+      "name": "Гвіздець"
+    },
+    {
+      "id": "uz-station-3463",
+      "latitude": 49.628015,
+      "longitude": 24.2265568,
+      "name": "Глібовичі"
+    },
+    {
+      "id": "uz-station-3464",
+      "latitude": 48.0799502,
+      "longitude": 25.9337211,
+      "name": "Глибока Бук."
+    },
+    {
+      "id": "uz-station-3465",
+      "latitude": 49.6170847,
+      "longitude": 25.5332473,
+      "name": "Глибочок-Вел."
+    },
+    {
+      "id": "uz-station-3466",
+      "latitude": 49.7374204,
+      "longitude": 23.8969618,
+      "name": "Глинна-Наварія"
+    },
+    {
+      "id": "uz-station-3467",
+      "latitude": 50.5079367,
+      "longitude": 26.1486549,
+      "name": "Глинськ-Загура"
+    },
+    {
+      "id": "uz-station-3468",
+      "latitude": 50.0689049,
+      "longitude": 23.9033779,
+      "name": "Глинсько"
+    },
+    {
+      "id": "uz-station-3469",
+      "latitude": 49.3280524,
+      "longitude": 24.1047921,
+      "name": "Гніздичів"
+    },
+    {
+      "id": "uz-station-3470",
+      "latitude": 50.6908786,
+      "longitude": 25.3195057,
+      "name": "Гнідава"
+    },
+    {
+      "id": "uz-station-3471",
+      "latitude": 49.2267869,
+      "longitude": 25.816185,
+      "name": "Говилів"
+    },
+    {
+      "id": "uz-station-3472",
+      "latitude": 48.5984289,
+      "longitude": 25.080044,
+      "name": "Годи-Турка"
+    },
+    {
+      "id": "uz-station-3473",
+      "latitude": 49.006005,
+      "longitude": 24.240706,
+      "name": "Голинь"
+    },
+    {
+      "id": "uz-station-3474",
+      "latitude": 51.083481,
+      "longitude": 25.0063518,
+      "name": "Голоби"
+    },
+    {
+      "id": "uz-station-3475",
+      "latitude": 48.7088087,
+      "longitude": 24.8885665,
+      "name": "Голосків"
+    },
+    {
+      "id": "uz-station-3477",
+      "latitude": 48.6825174,
+      "longitude": 25.4762378,
+      "name": "Городенка-Завод"
+    },
+    {
+      "id": "uz-station-3478",
+      "latitude": 49.5349247,
+      "longitude": 22.9287758,
+      "name": "Городовичі"
+    },
+    {
+      "id": "uz-station-3479",
+      "latitude": 50.686317,
+      "longitude": 26.1622882,
+      "name": "Городок"
+    },
+    {
+      "id": "uz-station-3480",
+      "latitude": 49.7891237,
+      "longitude": 23.6299844,
+      "name": "Городок-Льв"
+    },
+    {
+      "id": "uz-station-3481",
+      "latitude": 50.4497758,
+      "longitude": 24.8158692,
+      "name": "Горохів"
+    },
+    {
+      "id": "uz-station-3482",
+      "latitude": 50.7249104,
+      "longitude": 26.1165404,
+      "name": "Грабів"
+    },
+    {
+      "id": "uz-station-3483",
+      "latitude": 48.9777539,
+      "longitude": 23.4702653,
+      "name": "Гребенів"
+    },
+    {
+      "id": "uz-station-3484",
+      "latitude": 48.12341,
+      "longitude": 23.110355,
+      "name": "Гудя"
+    },
+    {
+      "id": "uz-station-3485",
+      "latitude": 49.5851168,
+      "longitude": 25.9535154,
+      "name": "Гуляй Поле"
+    },
+    {
+      "id": "uz-station-3487",
+      "latitude": 49.395998,
+      "longitude": 24.827401,
+      "name": "Гутиська"
+    },
+    {
+      "id": "uz-station-3488",
+      "latitude": 48.8389611,
+      "longitude": 24.775629,
+      "name": "Діброва"
+    },
+    {
+      "id": "uz-station-3489",
+      "latitude": 49.7418154,
+      "longitude": 24.1492737,
+      "name": "Давидів"
+    },
+    {
+      "id": "uz-station-3491",
+      "latitude": 49.5329304,
+      "longitude": 25.7850811,
+      "name": "Дачі"
+    },
+    {
+      "id": "uz-station-3493",
+      "latitude": 48.8040087,
+      "longitude": 24.7060204,
+      "name": "Дачник"
+    },
+    {
+      "id": "uz-station-3494",
+      "latitude": 50.6162492,
+      "longitude": 26.2344427,
+      "name": "Дворецька"
+    },
+    {
+      "id": "uz-station-3495",
+      "latitude": 48.508608,
+      "longitude": 24.616309,
+      "name": "Делятин"
+    },
+    {
+      "id": "uz-station-3496",
+      "latitude": 49.4713996,
+      "longitude": 25.3544484,
+      "name": "Денисів-Куп."
+    },
+    {
+      "id": "uz-station-3498",
+      "latitude": 49.2390038,
+      "longitude": 25.7732443,
+      "name": "Деренівка"
+    },
+    {
+      "id": "uz-station-3500",
+      "latitude": 49.5313643,
+      "longitude": 23.2069874,
+      "name": "Дизпром"
+    },
+    {
+      "id": "uz-station-3501",
+      "latitude": 49.5142756,
+      "longitude": 25.7253578,
+      "name": "Дичків"
+    },
+    {
+      "id": "uz-station-3502",
+      "latitude": 49.6146138,
+      "longitude": 23.8751392,
+      "name": "Дмитре"
+    },
+    {
+      "id": "uz-station-3503",
+      "latitude": 49.4395131,
+      "longitude": 23.5674823,
+      "name": "Добрівляни"
+    },
+    {
+      "id": "uz-station-3504",
+      "latitude": 49.5813537,
+      "longitude": 22.8136418,
+      "name": "Добромиль"
+    },
+    {
+      "id": "uz-station-3505",
+      "latitude": 48.160398,
+      "longitude": 22.756401,
+      "name": "Добросілля"
+    },
+    {
+      "id": "uz-station-3506",
+      "latitude": 50.1203667,
+      "longitude": 23.8325681,
+      "name": "Добросин"
+    },
+    {
+      "id": "uz-station-3507",
+      "latitude": 49.8660828,
+      "longitude": 23.6162904,
+      "name": "Добростани"
+    },
+    {
+      "id": "uz-station-3508",
+      "latitude": 48.5478118,
+      "longitude": 24.6944708,
+      "name": "Добротів"
+    },
+    {
+      "id": "uz-station-3509",
+      "latitude": 50.1985553,
+      "longitude": 24.35101,
+      "name": "Добротвір"
+    },
+    {
+      "id": "uz-station-3510",
+      "latitude": 49.1771868,
+      "longitude": 23.8763595,
+      "name": "Довге-Моршинське"
+    },
+    {
+      "id": "uz-station-3511",
+      "latitude": 48.9822723,
+      "longitude": 23.9840692,
+      "name": "Долина"
+    },
+    {
+      "id": "uz-station-3513",
+      "latitude": 48.6375841,
+      "longitude": 22.3358478,
+      "name": "Доманинці"
+    },
+    {
+      "id": "uz-station-3514",
+      "latitude": 49.4692867,
+      "longitude": 23.4904442,
+      "name": "Дорожів"
+    },
+    {
+      "id": "uz-station-3515",
+      "latitude": 49.3550316,
+      "longitude": 23.5436425,
+      "name": "Дрогобич"
+    },
+    {
+      "id": "uz-station-3516",
+      "latitude": 51.1322926,
+      "longitude": 24.8822308,
+      "name": "Дроздні"
+    },
+    {
+      "id": "uz-station-3517",
+      "latitude": 48.8448521,
+      "longitude": 24.7325572,
+      "name": "Дружба"
+    },
+    {
+      "id": "uz-station-3518",
+      "latitude": 50.554956,
+      "longitude": 25.1231036,
+      "name": "Дуб.Корчма"
+    },
+    {
+      "id": "uz-station-3519",
+      "latitude": 49.091912,
+      "longitude": 24.7955736,
+      "name": "Дубівці"
+    },
+    {
+      "id": "uz-station-3520",
+      "latitude": 49.4948882,
+      "longitude": 23.3829239,
+      "name": "Дубляни-Самб."
+    },
+    {
+      "id": "uz-station-3521",
+      "latitude": 49.8825334,
+      "longitude": 24.0920717,
+      "name": "Дубляни-Львівськ"
+    },
+    {
+      "id": "uz-station-3522",
+      "latitude": 49.4929394,
+      "longitude": 23.4152555,
+      "name": "Дубляни-2"
+    },
+    {
+      "id": "uz-station-3523",
+      "latitude": 50.3865273,
+      "longitude": 25.752763,
+      "name": "Дубно"
+    },
+    {
+      "id": "uz-station-3525",
+      "latitude": 48.8096068,
+      "longitude": 22.4876095,
+      "name": "Дубриничі"
+    },
+    {
+      "id": "uz-station-3527",
+      "latitude": 48.0168519,
+      "longitude": 23.0091155,
+      "name": "Дяково"
+    },
+    {
+      "id": "uz-station-3528",
+      "latitude": 48.3951363,
+      "longitude": 22.3139924,
+      "name": "Есень"
+    },
+    {
+      "id": "uz-station-3529",
+      "latitude": 49.038589,
+      "longitude": 24.75951,
+      "name": "Єзупіль"
+    },
+    {
+      "id": "uz-station-3530",
+      "latitude": 50.8222854,
+      "longitude": 25.443821,
+      "name": "Жабки"
+    },
+    {
+      "id": "uz-station-3531",
+      "latitude": 49.3778364,
+      "longitude": 24.1578168,
+      "name": "Жидачів"
+    },
+    {
+      "id": "uz-station-3533",
+      "latitude": 50.0494945,
+      "longitude": 23.9674973,
+      "name": "Жовква"
+    },
+    {
+      "id": "uz-station-3534",
+      "latitude": 49.2109423,
+      "longitude": 23.0214532,
+      "name": "Бойківська (колишня Жовтнева)"
+    },
+    {
+      "id": "uz-station-3535",
+      "latitude": 48.9869012,
+      "longitude": 22.6329601,
+      "name": "Жорнава"
+    },
+    {
+      "id": "uz-station-3537",
+      "latitude": 49.3128539,
+      "longitude": 24.3761818,
+      "name": "Журавно"
+    },
+    {
+      "id": "uz-station-3538",
+      "latitude": 48.3255075,
+      "longitude": 22.4172009,
+      "name": "Батрадь"
+    },
+    {
+      "id": "uz-station-3539",
+      "latitude": 50.1090952,
+      "longitude": 24.3311219,
+      "name": "Батятичі"
+    },
+    {
+      "id": "uz-station-3540",
+      "latitude": 49.183248,
+      "longitude": 24.687662,
+      "name": "Бовшів"
+    },
+    {
+      "id": "uz-station-3541",
+      "latitude": 49.517868,
+      "longitude": 24.2131869,
+      "name": "Борусів"
+    },
+    {
+      "id": "uz-station-3542",
+      "latitude": 50.7431032,
+      "longitude": 24.3588535,
+      "name": "Бубнів"
+    },
+    {
+      "id": "uz-station-3543",
+      "latitude": 49.4844182,
+      "longitude": 25.5598525,
+      "name": "Буцнів"
+    },
+    {
+      "id": "uz-station-3544",
+      "latitude": 48.660808,
+      "longitude": 25.353898,
+      "name": "Вікно"
+    },
+    {
+      "id": "uz-station-3546",
+      "latitude": 48.4657429,
+      "longitude": 25.3775933,
+      "name": "Вовчківці"
+    },
+    {
+      "id": "uz-station-3547",
+      "latitude": 49.2312962,
+      "longitude": 22.998438,
+      "name": "Волосянка"
+    },
+    {
+      "id": "uz-station-3549",
+      "latitude": 48.7692655,
+      "longitude": 24.8208875,
+      "name": "Ворона"
+    },
+    {
+      "id": "uz-station-3550",
+      "latitude": 48.6641788,
+      "longitude": 25.4855072,
+      "name": "Городенка-Місто"
+    },
+    {
+      "id": "uz-station-3551",
+      "latitude": 49.4389302,
+      "longitude": 24.2775414,
+      "name": "Городище"
+    },
+    {
+      "id": "uz-station-3552",
+      "latitude": 49.830924,
+      "longitude": 23.9732409,
+      "name": "Городоцька"
+    },
+    {
+      "id": "uz-station-3553",
+      "latitude": 48.00396,
+      "longitude": 23.767266,
+      "name": "Грушово"
+    },
+    {
+      "id": "uz-station-3554",
+      "latitude": 47.9869946,
+      "longitude": 23.8172036,
+      "name": "Нижня Апша"
+    },
+    {
+      "id": "uz-station-3556",
+      "latitude": 48.4759815,
+      "longitude": 24.5786629,
+      "name": "Дора"
+    },
+    {
+      "id": "uz-station-3558",
+      "latitude": 48.5454498,
+      "longitude": 22.938509,
+      "name": "Драчини"
+    },
+    {
+      "id": "uz-station-356",
+      "latitude": 51.2713668,
+      "longitude": 27.2208595,
+      "name": "Рокитне-Волинське"
+    },
+    {
+      "id": "uz-station-3560",
+      "latitude": 49.8007547,
+      "longitude": 24.0655732,
+      "name": "Зубрівська"
+    },
+    {
+      "id": "uz-station-3561",
+      "latitude": 49.4028344,
+      "longitude": 25.144684,
+      "name": "Йосипівка"
+    },
+    {
+      "id": "uz-station-3562",
+      "latitude": 48.5229188,
+      "longitude": 22.8785747,
+      "name": "Карпати"
+    },
+    {
+      "id": "uz-station-3563",
+      "latitude": 48.156154,
+      "longitude": 24.279324,
+      "name": "Кваси"
+    },
+    {
+      "id": "uz-station-3564",
+      "latitude": 49.4001903,
+      "longitude": 25.1013859,
+      "name": "Криве"
+    },
+    {
+      "id": "uz-station-3565",
+      "latitude": 48.2666149,
+      "longitude": 24.4180241,
+      "name": "Лазещина"
+    },
+    {
+      "id": "uz-station-3567",
+      "latitude": 48.5761538,
+      "longitude": 24.6122569,
+      "name": "Лойова"
+    },
+    {
+      "id": "uz-station-3568",
+      "latitude": 49.3166422,
+      "longitude": 22.9583898,
+      "name": "Лопушанка"
+    },
+    {
+      "id": "uz-station-3569",
+      "latitude": 48.9793484,
+      "longitude": 22.7842173,
+      "name": "Луг"
+    },
+    {
+      "id": "uz-station-357",
+      "latitude": 51.3016498,
+      "longitude": 27.0688494,
+      "name": "Томашгород"
+    },
+    {
+      "id": "uz-station-3570",
+      "latitude": 48.4249282,
+      "longitude": 22.248453,
+      "name": "Мінеральне"
+    },
+    {
+      "id": "uz-station-3571",
+      "latitude": 48.854363,
+      "longitude": 22.448099,
+      "name": "Малий Березний"
+    },
+    {
+      "id": "uz-station-3573",
+      "latitude": 49.3792217,
+      "longitude": 24.8986911,
+      "name": "Мечищив"
+    },
+    {
+      "id": "uz-station-3574",
+      "latitude": 49.3936702,
+      "longitude": 24.8475258,
+      "name": "Награбіє"
+    },
+    {
+      "id": "uz-station-3575",
+      "latitude": 48.55979,
+      "longitude": 23.028312,
+      "name": "Неліпино"
+    },
+    {
+      "id": "uz-station-3576",
+      "latitude": 48.1138498,
+      "longitude": 22.8875685,
+      "name": "Нове-Село"
+    },
+    {
+      "id": "uz-station-3577",
+      "latitude": 51.0408417,
+      "longitude": 24.478819,
+      "name": "Обеніжі"
+    },
+    {
+      "id": "uz-station-3578",
+      "latitude": 50.7311232,
+      "longitude": 26.3265949,
+      "name": "Олександрія-Ров."
+    },
+    {
+      "id": "uz-station-3579",
+      "latitude": 48.7870351,
+      "longitude": 23.342983,
+      "name": "Опорець"
+    },
+    {
+      "id": "uz-station-358",
+      "latitude": 51.3115413,
+      "longitude": 26.8915987,
+      "name": "Клесів"
+    },
+    {
+      "id": "uz-station-3580",
+      "latitude": 48.6443475,
+      "longitude": 25.2960485,
+      "name": "Острівець"
+    },
+    {
+      "id": "uz-station-3581",
+      "latitude": 48.562522,
+      "longitude": 25.070672,
+      "name": "Пядики"
+    },
+    {
+      "id": "uz-station-3582",
+      "latitude": 48.555825,
+      "longitude": 25.197465,
+      "name": "Підгайчики"
+    },
+    {
+      "id": "uz-station-3583",
+      "latitude": 48.5348785,
+      "longitude": 22.9059956,
+      "name": "Пасіка"
+    },
+    {
+      "id": "uz-station-3584",
+      "latitude": 49.7164669,
+      "longitude": 23.908478,
+      "name": "Пустомити"
+    },
+    {
+      "id": "uz-station-3585",
+      "latitude": 49.368611,
+      "longitude": 24.9653456,
+      "name": "Рибники"
+    },
+    {
+      "id": "uz-station-3586",
+      "latitude": 49.2356984,
+      "longitude": 22.9773699,
+      "name": "Розлуч"
+    },
+    {
+      "id": "uz-station-3587",
+      "latitude": 48.1949339,
+      "longitude": 23.1783008,
+      "name": "Рокосово"
+    },
+    {
+      "id": "uz-station-3588",
+      "latitude": 50.5883729,
+      "longitude": 24.3637766,
+      "name": "Ромош"
+    },
+    {
+      "id": "uz-station-3589",
+      "latitude": 48.626853,
+      "longitude": 25.6078434,
+      "name": "Рудка"
+    },
+    {
+      "id": "uz-station-3590",
+      "latitude": 51.1352591,
+      "longitude": 24.5840849,
+      "name": "Ружин"
+    },
+    {
+      "id": "uz-station-3591",
+      "latitude": 49.4458964,
+      "longitude": 25.2638997,
+      "name": "Садова"
+    },
+    {
+      "id": "uz-station-3592",
+      "latitude": 48.5676998,
+      "longitude": 23.0552034,
+      "name": "Сасівка"
+    },
+    {
+      "id": "uz-station-3593",
+      "latitude": 49.4823276,
+      "longitude": 25.4933633,
+      "name": "Серединки"
+    },
+    {
+      "id": "uz-station-3594",
+      "latitude": 49.4393866,
+      "longitude": 25.2325363,
+      "name": "Слобода-Теоф."
+    },
+    {
+      "id": "uz-station-3595",
+      "latitude": 47.9638801,
+      "longitude": 23.8682701,
+      "name": "Солотвино-Лікарня"
+    },
+    {
+      "id": "uz-station-3596",
+      "latitude": 49.467317,
+      "longitude": 25.3202823,
+      "name": "Ставки"
+    },
+    {
+      "id": "uz-station-3597",
+      "latitude": 48.9905005,
+      "longitude": 22.6704739,
+      "name": "Ставне ІІ"
+    },
+    {
+      "id": "uz-station-3598",
+      "latitude": 49.5007522,
+      "longitude": 23.1475514,
+      "name": "Стрілковичі"
+    },
+    {
+      "id": "uz-station-3599",
+      "latitude": 50.2552456,
+      "longitude": 24.3202104,
+      "name": "Стриханка"
+    },
+    {
+      "id": "uz-station-3600",
+      "latitude": 48.3452752,
+      "longitude": 24.5767688,
+      "name": "Татарів-Буковель"
+    },
+    {
+      "id": "uz-station-3601",
+      "latitude": 50.5134811,
+      "longitude": 24.2448521,
+      "name": "Трудолюбівка"
+    },
+    {
+      "id": "uz-station-3602",
+      "latitude": 51.0092648,
+      "longitude": 24.4525099,
+      "name": "Туропін"
+    },
+    {
+      "id": "uz-station-3603",
+      "latitude": 49.0948172,
+      "longitude": 22.9410421,
+      "name": "Нижній Турів"
+    },
+    {
+      "id": "uz-station-3604",
+      "latitude": 48.988237,
+      "longitude": 22.833387,
+      "name": "Ужок"
+    },
+    {
+      "id": "uz-station-3605",
+      "latitude": 48.1230691,
+      "longitude": 22.9404175,
+      "name": "Фанчиково"
+    },
+    {
+      "id": "uz-station-3606",
+      "latitude": 48.6153964,
+      "longitude": 25.2892305,
+      "name": "Хвалибога"
+    },
+    {
+      "id": "uz-station-3607",
+      "latitude": 48.6871321,
+      "longitude": 24.9184199,
+      "name": "Хлібичин"
+    },
+    {
+      "id": "uz-station-3608",
+      "latitude": 49.4780537,
+      "longitude": 25.4601343,
+      "name": "Ходачків Вел."
+    },
+    {
+      "id": "uz-station-3609",
+      "latitude": 48.5514867,
+      "longitude": 25.1169133,
+      "name": "Ценява"
+    },
+    {
+      "id": "uz-station-361",
+      "latitude": 51.3387763,
+      "longitude": 26.6029321,
+      "name": "Сарни"
+    },
+    {
+      "id": "uz-station-3610",
+      "latitude": 48.6779768,
+      "longitude": 24.9671602,
+      "name": "Черемхів"
+    },
+    {
+      "id": "uz-station-3611",
+      "latitude": 49.4527849,
+      "longitude": 24.2683083,
+      "name": "Чорний Острів"
+    },
+    {
+      "id": "uz-station-3612",
+      "latitude": 48.703476,
+      "longitude": 23.136218,
+      "name": "Яблунів"
+    },
+    {
+      "id": "uz-station-3613",
+      "latitude": 50.6952557,
+      "longitude": 24.3745304,
+      "name": "Яневичі"
+    },
+    {
+      "id": "uz-station-3614",
+      "latitude": 48.6231937,
+      "longitude": 25.5462599,
+      "name": "Ясенів-Пільний"
+    },
+    {
+      "id": "uz-station-3615",
+      "latitude": 49.5683817,
+      "longitude": 25.9647541,
+      "name": "1304 КМ"
+    },
+    {
+      "id": "uz-station-3618",
+      "latitude": 48.6428633,
+      "longitude": 23.0977117,
+      "name": "Оса"
+    },
+    {
+      "id": "uz-station-362",
+      "latitude": 50.9565396,
+      "longitude": 28.5935545,
+      "name": "Коростень-Жит."
+    },
+    {
+      "id": "uz-station-3620",
+      "latitude": 48.353931,
+      "longitude": 22.4251263,
+      "name": "1727.8 км"
+    },
+    {
+      "id": "uz-station-3621",
+      "latitude": 48.9412197,
+      "longitude": 22.5819683,
+      "name": "202 КМ"
+    },
+    {
+      "id": "uz-station-3622",
+      "latitude": 49.4714149,
+      "longitude": 25.3411674,
+      "name": "21 км"
+    },
+    {
+      "id": "uz-station-3623",
+      "latitude": 49.8455855,
+      "longitude": 23.6366694,
+      "name": "5 км"
+    },
+    {
+      "id": "uz-station-3624",
+      "latitude": 50.1337882,
+      "longitude": 25.3261817,
+      "name": "58 КМ"
+    },
+    {
+      "id": "uz-station-3626",
+      "latitude": 48.4737191,
+      "longitude": 25.3073499,
+      "name": "Заболотів"
+    },
+    {
+      "id": "uz-station-3627",
+      "latitude": 50.0378954,
+      "longitude": 24.9758983,
+      "name": "Заболотці"
+    },
+    {
+      "id": "uz-station-3628",
+      "latitude": 48.929561,
+      "longitude": 22.459589,
+      "name": "Забрідь"
+    },
+    {
+      "id": "uz-station-3629",
+      "latitude": 49.9493461,
+      "longitude": 23.9601007,
+      "name": "Завадів"
+    },
+    {
+      "id": "uz-station-363",
+      "latitude": 50.9354398,
+      "longitude": 28.5944795,
+      "name": "Чолівка"
+    },
+    {
+      "id": "uz-station-3630",
+      "latitude": 48.4118175,
+      "longitude": 25.5927752,
+      "name": "Завалля (РЗД)"
+    },
+    {
+      "id": "uz-station-3632",
+      "latitude": 50.4471478,
+      "longitude": 24.2516327,
+      "name": "Завишень"
+    },
+    {
+      "id": "uz-station-3633",
+      "latitude": 49.8778278,
+      "longitude": 24.4406402,
+      "name": "Задвір'я"
+    },
+    {
+      "id": "uz-station-3634",
+      "latitude": 49.5502821,
+      "longitude": 23.9178264,
+      "name": "Задорожня"
+    },
+    {
+      "id": "uz-station-3636",
+      "latitude": 48.6453913,
+      "longitude": 25.7384967,
+      "name": "Заліщики"
+    },
+    {
+      "id": "uz-station-3637",
+      "latitude": 48.4984361,
+      "longitude": 25.2117348,
+      "name": "Замулинці"
+    },
+    {
+      "id": "uz-station-3638",
+      "latitude": 48.6732517,
+      "longitude": 23.105454,
+      "name": "Занька"
+    },
+    {
+      "id": "uz-station-3639",
+      "latitude": 49.9203563,
+      "longitude": 24.2232419,
+      "name": "Запитів"
+    },
+    {
+      "id": "uz-station-364",
+      "latitude": 50.8932088,
+      "longitude": 28.5774471,
+      "name": "Білошиці"
+    },
+    {
+      "id": "uz-station-3640",
+      "latitude": 48.7702402,
+      "longitude": 22.4981253,
+      "name": "Зарічово"
+    },
+    {
+      "id": "uz-station-3641",
+      "latitude": 49.5206396,
+      "longitude": 22.7991199,
+      "name": "Зарічне"
+    },
+    {
+      "id": "uz-station-3642",
+      "latitude": 49.8080055,
+      "longitude": 23.3197551,
+      "name": "Заріччя"
+    },
+    {
+      "id": "uz-station-3643",
+      "latitude": 49.7647427,
+      "longitude": 25.0031871,
+      "name": "Зарваниця"
+    },
+    {
+      "id": "uz-station-3644",
+      "latitude": 50.4465466,
+      "longitude": 25.9707785,
+      "name": "Заруддя"
+    },
+    {
+      "id": "uz-station-3645",
+      "latitude": 49.7429411,
+      "longitude": 25.8213882,
+      "name": "Зарудечко"
+    },
+    {
+      "id": "uz-station-3647",
+      "latitude": 50.5007412,
+      "longitude": 24.8994297,
+      "name": "Заставє"
+    },
+    {
+      "id": "uz-station-3648",
+      "latitude": 49.8400082,
+      "longitude": 23.6777763,
+      "name": "Затока"
+    },
+    {
+      "id": "uz-station-3649",
+      "latitude": 49.9564255,
+      "longitude": 23.9909114,
+      "name": "Зашків"
+    },
+    {
+      "id": "uz-station-365",
+      "latitude": 50.8626386,
+      "longitude": 28.5890855,
+      "name": "Ушомир"
+    },
+    {
+      "id": "uz-station-3650",
+      "latitude": 49.6779581,
+      "longitude": 25.7629638,
+      "name": "Збараж"
+    },
+    {
+      "id": "uz-station-3651",
+      "latitude": 49.6917701,
+      "longitude": 25.132761,
+      "name": "Зборів"
+    },
+    {
+      "id": "uz-station-3652",
+      "latitude": 50.7988829,
+      "longitude": 25.5541134,
+      "name": "Звірів"
+    },
+    {
+      "id": "uz-station-3653",
+      "latitude": 50.5181031,
+      "longitude": 24.90896,
+      "name": "Звиняче"
+    },
+    {
+      "id": "uz-station-3656",
+      "latitude": 49.8344709,
+      "longitude": 23.8782008,
+      "name": "Зимна Вода"
+    },
+    {
+      "id": "uz-station-3657",
+      "latitude": 49.7893113,
+      "longitude": 24.8900853,
+      "name": "Злочів"
+    },
+    {
+      "id": "uz-station-3658",
+      "latitude": 48.5853403,
+      "longitude": 24.8528975,
+      "name": "Іванівці"
+    },
+    {
+      "id": "uz-station-366",
+      "latitude": 50.7957559,
+      "longitude": 28.6108512,
+      "name": "Лісівщина"
+    },
+    {
+      "id": "uz-station-3660",
+      "latitude": 50.6379607,
+      "longitude": 24.367958,
+      "name": "Іваничі"
+    },
+    {
+      "id": "uz-station-3661",
+      "latitude": 48.9254253,
+      "longitude": 24.7238535,
+      "name": "Івано-Франківськ"
+    },
+    {
+      "id": "uz-station-3662",
+      "latitude": 49.6540009,
+      "longitude": 25.689089,
+      "name": "Івашківці"
+    },
+    {
+      "id": "uz-station-3663",
+      "latitude": 50.8284862,
+      "longitude": 24.0581317,
+      "name": "Ізов"
+    },
+    {
+      "id": "uz-station-3665",
+      "latitude": 50.8303663,
+      "longitude": 25.4622891,
+      "name": "Ківерці"
+    },
+    {
+      "id": "uz-station-3667",
+      "latitude": 49.557789,
+      "longitude": 23.2948161,
+      "name": "Калинів"
+    },
+    {
+      "id": "uz-station-3668",
+      "latitude": 49.0126164,
+      "longitude": 24.3489717,
+      "name": "Калуш"
+    },
+    {
+      "id": "uz-station-3669",
+      "latitude": 48.692059,
+      "longitude": 22.413703,
+      "name": "Камяниця"
+    },
+    {
+      "id": "uz-station-367",
+      "latitude": 50.769726,
+      "longitude": 28.6200388,
+      "name": "Красносілка"
+    },
+    {
+      "id": "uz-station-3670",
+      "latitude": 50.3510119,
+      "longitude": 25.7003109,
+      "name": "Камяниця-Волин."
+    },
+    {
+      "id": "uz-station-3671",
+      "latitude": 50.0987805,
+      "longitude": 24.3569457,
+      "name": "Кам'янка-Бузька"
+    },
+    {
+      "id": "uz-station-3673",
+      "latitude": 49.8379877,
+      "longitude": 23.6349803,
+      "name": "Кам'янобрід"
+    },
+    {
+      "id": "uz-station-3674",
+      "latitude": 48.1712517,
+      "longitude": 23.1598234,
+      "name": "Кар'єр"
+    },
+    {
+      "id": "uz-station-3675",
+      "latitude": 49.7760679,
+      "longitude": 25.8731211,
+      "name": "Карначівка"
+    },
+    {
+      "id": "uz-station-3677",
+      "latitude": 50.7513761,
+      "longitude": 26.0277736,
+      "name": "Клевань"
+    },
+    {
+      "id": "uz-station-3678",
+      "latitude": 49.8554,
+      "longitude": 23.9805965,
+      "name": "Клепарів"
+    },
+    {
+      "id": "uz-station-3679",
+      "latitude": 50.865778,
+      "longitude": 25.3664446,
+      "name": "Клепачів"
+    },
+    {
+      "id": "uz-station-368",
+      "latitude": 50.691235,
+      "longitude": 28.624315,
+      "name": "Нова Борова"
+    },
+    {
+      "id": "uz-station-3680",
+      "latitude": 48.40909,
+      "longitude": 22.641695,
+      "name": "Ключарки"
+    },
+    {
+      "id": "uz-station-3681",
+      "latitude": 49.8216318,
+      "longitude": 24.7868397,
+      "name": "Княже"
+    },
+    {
+      "id": "uz-station-3682",
+      "latitude": 49.7964809,
+      "longitude": 23.4116068,
+      "name": "Княжий Міст"
+    },
+    {
+      "id": "uz-station-3683",
+      "latitude": 51.2212513,
+      "longitude": 24.7124893,
+      "name": "Ковель-Пас."
+    },
+    {
+      "id": "uz-station-3684",
+      "latitude": 49.4294691,
+      "longitude": 25.1642758,
+      "name": "Козова"
+    },
+    {
+      "id": "uz-station-3686",
+      "latitude": 50.0017505,
+      "longitude": 24.2751529,
+      "name": "Колодно"
+    },
+    {
+      "id": "uz-station-3687",
+      "latitude": 51.1805877,
+      "longitude": 24.7937763,
+      "name": "Колодяжне"
+    },
+    {
+      "id": "uz-station-3688",
+      "latitude": 48.5346411,
+      "longitude": 25.0603855,
+      "name": "Коломия"
+    },
+    {
+      "id": "uz-station-3689",
+      "latitude": 48.465422,
+      "longitude": 22.769094,
+      "name": "Кольчино"
+    },
+    {
+      "id": "uz-station-369",
+      "latitude": 50.6164261,
+      "longitude": 28.64256,
+      "name": "Фасова"
+    },
+    {
+      "id": "uz-station-3690",
+      "latitude": 49.6577483,
+      "longitude": 23.6800356,
+      "name": "Комарно"
+    },
+    {
+      "id": "uz-station-3691",
+      "latitude": 49.8233246,
+      "longitude": 23.9908576,
+      "name": "Коновальця"
+    },
+    {
+      "id": "uz-station-3692",
+      "latitude": 49.2155958,
+      "longitude": 23.7514563,
+      "name": "Конюхів"
+    },
+    {
+      "id": "uz-station-3693",
+      "latitude": 49.5966381,
+      "longitude": 23.3555896,
+      "name": "Конюшки"
+    },
+    {
+      "id": "uz-station-3694",
+      "latitude": 49.0989358,
+      "longitude": 25.9275239,
+      "name": "Копичинці"
+    },
+    {
+      "id": "uz-station-3695",
+      "latitude": 48.153377,
+      "longitude": 23.141302,
+      "name": "Королево"
+    },
+    {
+      "id": "uz-station-3696",
+      "latitude": 49.6687287,
+      "longitude": 23.5705047,
+      "name": "Коропуж"
+    },
+    {
+      "id": "uz-station-3698",
+      "latitude": 48.6537785,
+      "longitude": 25.0169443,
+      "name": "Коршів"
+    },
+    {
+      "id": "uz-station-3699",
+      "latitude": 48.287354,
+      "longitude": 22.466434,
+      "name": "Косини"
+    },
+    {
+      "id": "uz-station-370",
+      "latitude": 50.5725622,
+      "longitude": 28.6575662,
+      "name": "Галинівка"
+    },
+    {
+      "id": "uz-station-3700",
+      "latitude": 48.2132093,
+      "longitude": 25.9756792,
+      "name": "Космин"
+    },
+    {
+      "id": "uz-station-3701",
+      "latitude": 50.8711091,
+      "longitude": 26.443516,
+      "name": "Костопіль"
+    },
+    {
+      "id": "uz-station-3702",
+      "latitude": 48.644172,
+      "longitude": 25.71891,
+      "name": "Кострижівка"
+    },
+    {
+      "id": "uz-station-3703",
+      "latitude": 48.9449686,
+      "longitude": 22.6008081,
+      "name": "Кострина"
+    },
+    {
+      "id": "uz-station-3704",
+      "latitude": 49.8467164,
+      "longitude": 26.0464453,
+      "name": "Коськівці"
+    },
+    {
+      "id": "uz-station-3705",
+      "latitude": 49.0802242,
+      "longitude": 25.9161679,
+      "name": "Котівка"
+    },
+    {
+      "id": "uz-station-3707",
+      "latitude": 48.1448772,
+      "longitude": 25.9255792,
+      "name": "Червона Діброва"
+    },
+    {
+      "id": "uz-station-3708",
+      "latitude": 49.9168901,
+      "longitude": 24.614684,
+      "name": "Красне"
+    },
+    {
+      "id": "uz-station-3709",
+      "latitude": 49.7170677,
+      "longitude": 25.8254998,
+      "name": "Красносельці"
+    },
+    {
+      "id": "uz-station-371",
+      "latitude": 50.5374564,
+      "longitude": 28.6670312,
+      "name": "Топорище"
+    },
+    {
+      "id": "uz-station-3712",
+      "latitude": 49.3293451,
+      "longitude": 25.6839681,
+      "name": "Кровинка"
+    },
+    {
+      "id": "uz-station-3716",
+      "latitude": 49.9901738,
+      "longitude": 24.0421533,
+      "name": "Куликів"
+    },
+    {
+      "id": "uz-station-3718",
+      "latitude": 49.6287225,
+      "longitude": 25.4845441,
+      "name": "Курівці-Терноп."
+    },
+    {
+      "id": "uz-station-3719",
+      "latitude": 49.6224511,
+      "longitude": 25.6622736,
+      "name": "Курники"
+    },
+    {
+      "id": "uz-station-372",
+      "latitude": 50.5048568,
+      "longitude": 28.6722994,
+      "name": "Андріївка"
+    },
+    {
+      "id": "uz-station-3720",
+      "latitude": 50.7147488,
+      "longitude": 26.3141441,
+      "name": "Кустин"
+    },
+    {
+      "id": "uz-station-3721",
+      "latitude": 49.9976656,
+      "longitude": 24.8753029,
+      "name": "Кути"
+    },
+    {
+      "id": "uz-station-3722",
+      "latitude": 49.9009605,
+      "longitude": 24.5448207,
+      "name": "Куткор"
+    },
+    {
+      "id": "uz-station-3723",
+      "latitude": 49.106595,
+      "longitude": 23.88296,
+      "name": "Лісовичі"
+    },
+    {
+      "id": "uz-station-3724",
+      "latitude": 49.3981595,
+      "longitude": 25.0730819,
+      "name": "Літятин"
+    },
+    {
+      "id": "uz-station-3725",
+      "latitude": 48.8106439,
+      "longitude": 23.357596,
+      "name": "Лавочне"
+    },
+    {
+      "id": "uz-station-3726",
+      "latitude": 50.6371595,
+      "longitude": 25.1713943,
+      "name": "Лаврів"
+    },
+    {
+      "id": "uz-station-3727",
+      "latitude": 50.164576,
+      "longitude": 23.7943911,
+      "name": "Лавриків"
+    },
+    {
+      "id": "uz-station-3728",
+      "latitude": 48.5523781,
+      "longitude": 24.732554,
+      "name": "Ланчин"
+    },
+    {
+      "id": "uz-station-373",
+      "latitude": 50.4559861,
+      "longitude": 28.6823099,
+      "name": "Горбаші"
+    },
+    {
+      "id": "uz-station-3731",
+      "latitude": 50.2016915,
+      "longitude": 23.7197104,
+      "name": "Липник"
+    },
+    {
+      "id": "uz-station-3732",
+      "latitude": 49.6106092,
+      "longitude": 25.6657954,
+      "name": "Лозова"
+    },
+    {
+      "id": "uz-station-3734",
+      "latitude": 48.3618616,
+      "longitude": 25.7709643,
+      "name": "Лужани"
+    },
+    {
+      "id": "uz-station-3735",
+      "latitude": 49.3609814,
+      "longitude": 23.015433,
+      "name": "Верхній Лужок"
+    },
+    {
+      "id": "uz-station-3736",
+      "latitude": 49.6009205,
+      "longitude": 23.385129,
+      "name": "Луки"
+    },
+    {
+      "id": "uz-station-3738",
+      "latitude": 50.7579735,
+      "longitude": 25.3510605,
+      "name": "Луцьк"
+    },
+    {
+      "id": "uz-station-3739",
+      "latitude": 50.2210722,
+      "longitude": 23.6632912,
+      "name": "Лушки"
+    },
+    {
+      "id": "uz-station-374",
+      "latitude": 50.3682808,
+      "longitude": 28.6920977,
+      "name": "Строковиці"
+    },
+    {
+      "id": "uz-station-3740",
+      "latitude": 49.839839,
+      "longitude": 23.9940599,
+      "name": "Львів-Головний"
+    },
+    {
+      "id": "uz-station-3741",
+      "latitude": 48.5255791,
+      "longitude": 24.6205989,
+      "name": "Любіжня"
+    },
+    {
+      "id": "uz-station-3742",
+      "latitude": 49.715343,
+      "longitude": 23.7317029,
+      "name": "Любінь-Великий"
+    },
+    {
+      "id": "uz-station-3744",
+      "latitude": 49.1497555,
+      "longitude": 23.6951409,
+      "name": "Любинці"
+    },
+    {
+      "id": "uz-station-3745",
+      "latitude": 51.1619313,
+      "longitude": 24.8254804,
+      "name": "Любитів"
+    },
+    {
+      "id": "uz-station-3746",
+      "latitude": 51.1796686,
+      "longitude": 24.6206328,
+      "name": "Люблінець-Вол."
+    },
+    {
+      "id": "uz-station-3747",
+      "latitude": 50.7679534,
+      "longitude": 26.3748499,
+      "name": "Любомирськ"
+    },
+    {
+      "id": "uz-station-375",
+      "latitude": 50.267879,
+      "longitude": 28.699233,
+      "name": "Житомир"
+    },
+    {
+      "id": "uz-station-3750",
+      "latitude": 48.828953,
+      "longitude": 22.4686425,
+      "name": "Мірча"
+    },
+    {
+      "id": "uz-station-3751",
+      "latitude": 49.7189932,
+      "longitude": 23.8304835,
+      "name": "Містки"
+    },
+    {
+      "id": "uz-station-3754",
+      "latitude": 49.0162516,
+      "longitude": 24.5566555,
+      "name": "Майдан"
+    },
+    {
+      "id": "uz-station-3755",
+      "latitude": 49.5965503,
+      "longitude": 25.9060744,
+      "name": "Максимівка-Терн."
+    },
+    {
+      "id": "uz-station-3757",
+      "latitude": 49.6967008,
+      "longitude": 25.8091868,
+      "name": "Малий Глиб."
+    },
+    {
+      "id": "uz-station-3758",
+      "latitude": 51.0951181,
+      "longitude": 26.5500468,
+      "name": "Малинськ"
+    },
+    {
+      "id": "uz-station-3760",
+      "latitude": 48.3527346,
+      "longitude": 25.8342046,
+      "name": "Мамаївці"
+    },
+    {
+      "id": "uz-station-3762",
+      "latitude": 51.2930963,
+      "longitude": 25.533395,
+      "name": "Маневичі"
+    },
+    {
+      "id": "uz-station-3763",
+      "latitude": 48.8194979,
+      "longitude": 24.7882633,
+      "name": "Марківці"
+    },
+    {
+      "id": "uz-station-3764",
+      "latitude": 49.233888,
+      "longitude": 24.600966,
+      "name": "Мартинів"
+    },
+    {
+      "id": "uz-station-3765",
+      "latitude": 48.5094474,
+      "longitude": 25.1661387,
+      "name": "Матіївці"
+    },
+    {
+      "id": "uz-station-3767",
+      "latitude": 50.0251907,
+      "longitude": 23.9964595,
+      "name": "Мацошин"
+    },
+    {
+      "id": "uz-station-3768",
+      "latitude": 49.7211016,
+      "longitude": 25.1023776,
+      "name": "Метенів"
+    },
+    {
+      "id": "uz-station-3770",
+      "latitude": 49.5115649,
+      "longitude": 23.9535247,
+      "name": "Миколаїв-Дніст."
+    },
+    {
+      "id": "uz-station-3771",
+      "latitude": 50.5163192,
+      "longitude": 26.2377119,
+      "name": "Мартинівка"
+    },
+    {
+      "id": "uz-station-3772",
+      "latitude": 49.3606355,
+      "longitude": 25.6495967,
+      "name": "Микулинці Струс."
+    },
+    {
+      "id": "uz-station-3773",
+      "latitude": 48.3969054,
+      "longitude": 24.593784,
+      "name": "Микуличин"
+    },
+    {
+      "id": "uz-station-3775",
+      "latitude": 50.421637,
+      "longitude": 25.8541104,
+      "name": "Мирогоща"
+    },
+    {
+      "id": "uz-station-3776",
+      "latitude": 49.2318352,
+      "longitude": 23.8619614,
+      "name": "Миртюки"
+    },
+    {
+      "id": "uz-station-3777",
+      "latitude": 50.1519088,
+      "longitude": 25.4054976,
+      "name": "Михайлівка"
+    },
+    {
+      "id": "uz-station-3778",
+      "latitude": 49.38539,
+      "longitude": 23.5869598,
+      "name": "Михайловичі"
+    },
+    {
+      "id": "uz-station-3779",
+      "latitude": 50.9864004,
+      "longitude": 26.5161123,
+      "name": "Моквин"
+    },
+    {
+      "id": "uz-station-3780",
+      "latitude": 50.4364911,
+      "longitude": 25.9467955,
+      "name": "Мокрів"
+    },
+    {
+      "id": "uz-station-3781",
+      "latitude": 49.3274098,
+      "longitude": 24.33286,
+      "name": "Молодинче"
+    },
+    {
+      "id": "uz-station-3782",
+      "latitude": 49.9028131,
+      "longitude": 23.5891914,
+      "name": "Молошковичі"
+    },
+    {
+      "id": "uz-station-3783",
+      "latitude": 49.1501342,
+      "longitude": 23.8745693,
+      "name": "Моршин"
+    },
+    {
+      "id": "uz-station-3784",
+      "latitude": 49.8184498,
+      "longitude": 23.1305364,
+      "name": "Мостиська-1"
+    },
+    {
+      "id": "uz-station-3785",
+      "latitude": 49.816457,
+      "longitude": 23.032509,
+      "name": "Мостиська-2"
+    },
+    {
+      "id": "uz-station-3786",
+      "latitude": 50.1857196,
+      "longitude": 23.7645221,
+      "name": "Мошана"
+    },
+    {
+      "id": "uz-station-3788",
+      "latitude": 48.4292033,
+      "longitude": 22.711999,
+      "name": "Мукачево"
+    },
+    {
+      "id": "uz-station-3789",
+      "latitude": 48.4215916,
+      "longitude": 22.6848313,
+      "name": "Мукачево Перев."
+    },
+    {
+      "id": "uz-station-3790",
+      "latitude": 48.4403905,
+      "longitude": 22.7354765,
+      "name": "Мукачево-Прилад"
+    },
+    {
+      "id": "uz-station-3793",
+      "latitude": 49.8297305,
+      "longitude": 23.7729744,
+      "name": "Мшана"
+    },
+    {
+      "id": "uz-station-3794",
+      "latitude": 49.1367996,
+      "longitude": 22.9874754,
+      "name": "Нижня Яблунька"
+    },
+    {
+      "id": "uz-station-3795",
+      "latitude": 48.9945937,
+      "longitude": 24.0722251,
+      "name": "Надіїв"
+    },
+    {
+      "id": "uz-station-3796",
+      "latitude": 48.6241806,
+      "longitude": 24.5848704,
+      "name": "Надвірна"
+    },
+    {
+      "id": "uz-station-3797",
+      "latitude": 49.5421752,
+      "longitude": 23.0815294,
+      "name": "Надиби"
+    },
+    {
+      "id": "uz-station-3798",
+      "latitude": 48.674249,
+      "longitude": 22.384804,
+      "name": "Невицьке"
+    },
+    {
+      "id": "uz-station-3799",
+      "latitude": 48.68463,
+      "longitude": 22.40171,
+      "name": "Кам'яниця-Підзамок"
+    },
+    {
+      "id": "uz-station-3800",
+      "latitude": 49.2802287,
+      "longitude": 23.7935052,
+      "name": "Нежухів"
+    },
+    {
+      "id": "uz-station-3801",
+      "latitude": 51.2013855,
+      "longitude": 26.574185,
+      "name": "Немовичі"
+    },
+    {
+      "id": "uz-station-3802",
+      "latitude": 48.399721,
+      "longitude": 25.6531805,
+      "name": "Неполоківці"
+    },
+    {
+      "id": "uz-station-3803",
+      "latitude": 50.6113862,
+      "longitude": 25.1560375,
+      "name": "Несвіч-Волинський"
+    },
+    {
+      "id": "uz-station-3805",
+      "latitude": 50.5329119,
+      "longitude": 25.0781418,
+      "name": "Ниви Губин"
+    },
+    {
+      "id": "uz-station-3806",
+      "latitude": 49.6896316,
+      "longitude": 22.8188816,
+      "name": "Нижанковичі"
+    },
+    {
+      "id": "uz-station-3807",
+      "latitude": 49.1034371,
+      "longitude": 23.6406088,
+      "name": "Нижнє-Синьовидне"
+    },
+    {
+      "id": "uz-station-3808",
+      "latitude": 49.6184678,
+      "longitude": 22.8432369,
+      "name": "Нове Місто"
+    },
+    {
+      "id": "uz-station-3809",
+      "latitude": 50.0476086,
+      "longitude": 24.3319927,
+      "name": "Новий Став"
+    },
+    {
+      "id": "uz-station-3810",
+      "latitude": 49.6220851,
+      "longitude": 23.4679482,
+      "name": "Новосілки"
+    },
+    {
+      "id": "uz-station-3812",
+      "latitude": 50.7597277,
+      "longitude": 25.9726169,
+      "name": "Новостав"
+    },
+    {
+      "id": "uz-station-3813",
+      "latitude": 49.4756008,
+      "longitude": 23.4504429,
+      "name": "Новошичі"
+    },
+    {
+      "id": "uz-station-3814",
+      "latitude": 50.6762476,
+      "longitude": 26.1795791,
+      "name": "Обарів"
+    },
+    {
+      "id": "uz-station-3815",
+      "latitude": 49.7813327,
+      "longitude": 23.8926139,
+      "name": "Оброшин"
+    },
+    {
+      "id": "uz-station-3816",
+      "latitude": 50.9282706,
+      "longitude": 24.3852968,
+      "name": "Овадно"
+    },
+    {
+      "id": "uz-station-3817",
+      "latitude": 49.9726316,
+      "longitude": 24.8219475,
+      "name": "Ожидів"
+    },
+    {
+      "id": "uz-station-3818",
+      "latitude": 50.6602013,
+      "longitude": 25.2217314,
+      "name": "Оздів"
+    },
+    {
+      "id": "uz-station-3819",
+      "latitude": 49.642327,
+      "longitude": 25.3344881,
+      "name": "Озерна"
+    },
+    {
+      "id": "uz-station-3820",
+      "latitude": 50.4576061,
+      "longitude": 26.0353308,
+      "name": "Озеряни"
+    },
+    {
+      "id": "uz-station-3822",
+      "latitude": 48.464328,
+      "longitude": 25.34734,
+      "name": "Олешків"
+    },
+    {
+      "id": "uz-station-3824",
+      "latitude": 50.7833456,
+      "longitude": 25.7391396,
+      "name": "Олика"
+    },
+    {
+      "id": "uz-station-3825",
+      "latitude": 48.6544794,
+      "longitude": 22.3481362,
+      "name": "Оноківці"
+    },
+    {
+      "id": "uz-station-3826",
+      "latitude": 51.3198845,
+      "longitude": 26.5741682,
+      "name": "Орловка"
+    },
+    {
+      "id": "uz-station-3830",
+      "latitude": 48.7365596,
+      "longitude": 24.8452902,
+      "name": "Отинія"
+    },
+    {
+      "id": "uz-station-3831",
+      "latitude": 49.3686253,
+      "longitude": 23.929081,
+      "name": "Пятничани"
+    },
+    {
+      "id": "uz-station-3832",
+      "latitude": 49.8473199,
+      "longitude": 24.1287096,
+      "name": "Підбірці"
+    },
+    {
+      "id": "uz-station-3833",
+      "latitude": 49.3800654,
+      "longitude": 24.7781473,
+      "name": "Підвисоке"
+    },
+    {
+      "id": "uz-station-3834",
+      "latitude": 49.8314391,
+      "longitude": 23.1755383,
+      "name": "Підгать"
+    },
+    {
+      "id": "uz-station-3838",
+      "latitude": 49.8511313,
+      "longitude": 24.0339587,
+      "name": "Підзамче"
+    },
+    {
+      "id": "uz-station-3840",
+      "latitude": 50.3281488,
+      "longitude": 25.6793404,
+      "name": "Підлужжя"
+    },
+    {
+      "id": "uz-station-3841",
+      "latitude": 49.673372,
+      "longitude": 24.2075213,
+      "name": "Підмонастир"
+    },
+    {
+      "id": "uz-station-3842",
+      "latitude": 49.4497267,
+      "longitude": 23.9561716,
+      "name": "Пісочне"
+    },
+    {
+      "id": "uz-station-3843",
+      "latitude": 49.2809643,
+      "longitude": 23.9350891,
+      "name": "Піщани"
+    },
+    {
+      "id": "uz-station-3844",
+      "latitude": 48.987314,
+      "longitude": 24.666148,
+      "name": "Павлівка"
+    },
+    {
+      "id": "uz-station-3845",
+      "latitude": 50.7804618,
+      "longitude": 25.6426048,
+      "name": "Пальче"
+    },
+    {
+      "id": "uz-station-3846",
+      "latitude": 50.1454181,
+      "longitude": 23.8093187,
+      "name": "Панчишини"
+    },
+    {
+      "id": "uz-station-3848",
+      "latitude": 49.7836806,
+      "longitude": 25.9052011,
+      "name": "Пахиня"
+    },
+    {
+      "id": "uz-station-3849",
+      "latitude": 50.9886918,
+      "longitude": 25.1554321,
+      "name": "Переспа"
+    },
+    {
+      "id": "uz-station-3850",
+      "latitude": 48.732846,
+      "longitude": 22.478732,
+      "name": "Перечин"
+    },
+    {
+      "id": "uz-station-3851",
+      "latitude": 49.8096607,
+      "longitude": 24.0304364,
+      "name": "Персенківка"
+    },
+    {
+      "id": "uz-station-3853",
+      "latitude": 51.1957778,
+      "longitude": 24.7561884,
+      "name": "Білий Налив"
+    },
+    {
+      "id": "uz-station-3854",
+      "latitude": 48.1038653,
+      "longitude": 24.257523,
+      "name": "Білин"
+    },
+    {
+      "id": "uz-station-3856",
+      "latitude": 50.7395345,
+      "longitude": 26.3440619,
+      "name": "Волошки"
+    },
+    {
+      "id": "uz-station-3860",
+      "latitude": 51.2528906,
+      "longitude": 25.0087428,
+      "name": "Гривятки"
+    },
+    {
+      "id": "uz-station-3861",
+      "latitude": 48.714463,
+      "longitude": 23.238168,
+      "name": "Гукливий"
+    },
+    {
+      "id": "uz-station-3863",
+      "latitude": 48.792852,
+      "longitude": 22.490662,
+      "name": "Дубриничі(Зп)"
+    },
+    {
+      "id": "uz-station-3864",
+      "latitude": 48.4096956,
+      "longitude": 22.2817787,
+      "name": "Есень-Платформа"
+    },
+    {
+      "id": "uz-station-3865",
+      "latitude": 51.3028927,
+      "longitude": 26.1555261,
+      "name": "Желуцьк"
+    },
+    {
+      "id": "uz-station-3866",
+      "latitude": 51.2960883,
+      "longitude": 26.099782,
+      "name": "Жолуцськ"
+    },
+    {
+      "id": "uz-station-3868",
+      "latitude": 49.0021114,
+      "longitude": 22.6382732,
+      "name": "Загарб"
+    },
+    {
+      "id": "uz-station-3869",
+      "latitude": 49.9462907,
+      "longitude": 24.7493691,
+      "name": "Закомар'я"
+    },
+    {
+      "id": "uz-station-3870",
+      "latitude": 49.861531,
+      "longitude": 24.2770386,
+      "name": "Залуги"
+    },
+    {
+      "id": "uz-station-3872",
+      "latitude": 51.2800679,
+      "longitude": 25.1911313,
+      "name": "Заячівка"
+    },
+    {
+      "id": "uz-station-3873",
+      "latitude": 50.7933492,
+      "longitude": 26.3947821,
+      "name": "Кам'яна гора"
+    },
+    {
+      "id": "uz-station-3874",
+      "latitude": 51.1378271,
+      "longitude": 26.5596931,
+      "name": "Карачун"
+    },
+    {
+      "id": "uz-station-3875",
+      "latitude": 50.5578264,
+      "longitude": 26.2601877,
+      "name": "Квасилів"
+    },
+    {
+      "id": "uz-station-3878",
+      "latitude": 51.3165193,
+      "longitude": 25.889888,
+      "name": "Вараш"
+    },
+    {
+      "id": "uz-station-3879",
+      "latitude": 50.8411778,
+      "longitude": 26.4248228,
+      "name": "Лісопіль"
+    },
+    {
+      "id": "uz-station-3888",
+      "latitude": 50.7402032,
+      "longitude": 26.1109829,
+      "name": "Оржів"
+    },
+    {
+      "id": "uz-station-3889",
+      "latitude": 50.9419654,
+      "longitude": 26.4867001,
+      "name": "Пісків"
+    },
+    {
+      "id": "uz-station-3893",
+      "latitude": 49.9285297,
+      "longitude": 24.6942088,
+      "name": "Петричі"
+    },
+    {
+      "id": "uz-station-3894",
+      "latitude": 51.3002746,
+      "longitude": 25.7100704,
+      "name": "Польська Гора"
+    },
+    {
+      "id": "uz-station-3895",
+      "latitude": 50.8668343,
+      "longitude": 24.2107773,
+      "name": "П’ятидні"
+    },
+    {
+      "id": "uz-station-3896",
+      "latitude": 48.3614959,
+      "longitude": 22.4610329,
+      "name": "Серне"
+    },
+    {
+      "id": "uz-station-3897",
+      "latitude": 51.2841436,
+      "longitude": 25.2305102,
+      "name": "Рись"
+    },
+    {
+      "id": "uz-station-3898",
+      "latitude": 48.3771896,
+      "longitude": 22.3534841,
+      "name": "Свобода"
+    },
+    {
+      "id": "uz-station-3900",
+      "latitude": 51.0470087,
+      "longitude": 25.0893332,
+      "name": "Стохід"
+    },
+    {
+      "id": "uz-station-3902",
+      "latitude": 51.2448342,
+      "longitude": 24.938841,
+      "name": "Уховецьк"
+    },
+    {
+      "id": "uz-station-3903",
+      "latitude": 48.1616314,
+      "longitude": 23.2977558,
+      "name": "Хуст(Зп)"
+    },
+    {
+      "id": "uz-station-3905",
+      "latitude": 48.4827161,
+      "longitude": 22.8152453,
+      "name": "Чинадійово"
+    },
+    {
+      "id": "uz-station-3906",
+      "latitude": 50.6595278,
+      "longitude": 26.2199908,
+      "name": "Шпанів"
+    },
+    {
+      "id": "uz-station-3907",
+      "latitude": 51.0212444,
+      "longitude": 26.5331153,
+      "name": "Яринівка"
+    },
+    {
+      "id": "uz-station-3909",
+      "latitude": 49.8596526,
+      "longitude": 24.2227262,
+      "name": "Пикуловичі"
+    },
+    {
+      "id": "uz-station-3910",
+      "latitude": 48.712302,
+      "longitude": 24.8713303,
+      "name": "166 км"
+    },
+    {
+      "id": "uz-station-3911",
+      "latitude": 49.7205844,
+      "longitude": 24.1768408,
+      "name": "22 КМ"
+    },
+    {
+      "id": "uz-station-3914",
+      "latitude": 51.3294854,
+      "longitude": 26.4101028,
+      "name": "329 КМ"
+    },
+    {
+      "id": "uz-station-3915",
+      "latitude": 49.6685305,
+      "longitude": 24.2247462,
+      "name": "33 КМ"
+    },
+    {
+      "id": "uz-station-3916",
+      "latitude": 51.3147883,
+      "longitude": 25.9413815,
+      "name": "362 КМ"
+    },
+    {
+      "id": "uz-station-3917",
+      "latitude": 49.6530121,
+      "longitude": 23.5095727,
+      "name": "Підгайчики"
+    },
+    {
+      "id": "uz-station-3918",
+      "latitude": 51.2928411,
+      "longitude": 25.4578543,
+      "name": "397 КМ"
+    },
+    {
+      "id": "uz-station-3919",
+      "latitude": 49.6065107,
+      "longitude": 24.2297029,
+      "name": "40 км"
+    },
+    {
+      "id": "uz-station-3920",
+      "latitude": 51.2338431,
+      "longitude": 24.8249388,
+      "name": "442 КМ"
+    },
+    {
+      "id": "uz-station-3921",
+      "latitude": 51.2058905,
+      "longitude": 24.7607134,
+      "name": "448 КМ"
+    },
+    {
+      "id": "uz-station-3922",
+      "latitude": 49.5316429,
+      "longitude": 23.2453966,
+      "name": "Новий"
+    },
+    {
+      "id": "uz-station-3923",
+      "latitude": 51.2784276,
+      "longitude": 26.5920639,
+      "name": "79 КМ"
+    },
+    {
+      "id": "uz-station-3924",
+      "latitude": 51.3049197,
+      "longitude": 26.5983125,
+      "name": "84 КМ"
+    },
+    {
+      "id": "uz-station-3925",
+      "latitude": 50.4272696,
+      "longitude": 24.7516209,
+      "name": "98 КМ"
+    },
+    {
+      "id": "uz-station-3926",
+      "latitude": 48.5980033,
+      "longitude": 22.2941487,
+      "name": "ЛВЧ 5"
+    },
+    {
+      "id": "uz-station-3927",
+      "latitude": 49.7402699,
+      "longitude": 25.0861627,
+      "name": "Плугів"
+    },
+    {
+      "id": "uz-station-3928",
+      "latitude": 51.272256,
+      "longitude": 25.1328467,
+      "name": "Повурськ"
+    },
+    {
+      "id": "uz-station-3929",
+      "latitude": 51.1064321,
+      "longitude": 24.9334717,
+      "name": "Погиньки"
+    },
+    {
+      "id": "uz-station-3930",
+      "latitude": 49.311608,
+      "longitude": 24.0405066,
+      "name": "Покрівці"
+    },
+    {
+      "id": "uz-station-3931",
+      "latitude": 49.8777665,
+      "longitude": 24.3725269,
+      "name": "Полоничі"
+    },
+    {
+      "id": "uz-station-3932",
+      "latitude": 49.8879337,
+      "longitude": 24.4902452,
+      "name": "Полтва"
+    },
+    {
+      "id": "uz-station-3933",
+      "latitude": 49.4089972,
+      "longitude": 24.4334887,
+      "name": "Помонято"
+    },
+    {
+      "id": "uz-station-3934",
+      "latitude": 50.069153,
+      "longitude": 25.071764,
+      "name": "Пониковиця"
+    },
+    {
+      "id": "uz-station-3935",
+      "latitude": 49.6872348,
+      "longitude": 23.7029596,
+      "name": "Порічне"
+    },
+    {
+      "id": "uz-station-3936",
+      "latitude": 48.9401768,
+      "longitude": 22.4749374,
+      "name": "Пороги"
+    },
+    {
+      "id": "uz-station-3937",
+      "latitude": 50.8724785,
+      "longitude": 24.3388067,
+      "name": "Пост 8 КМ"
+    },
+    {
+      "id": "uz-station-3938",
+      "latitude": 49.3770223,
+      "longitude": 24.9814329,
+      "name": "Потутори"
+    },
+    {
+      "id": "uz-station-3939",
+      "latitude": 48.6482173,
+      "longitude": 25.6810251,
+      "name": "Прилипче"
+    },
+    {
+      "id": "uz-station-3940",
+      "latitude": 50.7921392,
+      "longitude": 25.3759113,
+      "name": "Прилуцька"
+    },
+    {
+      "id": "uz-station-3941",
+      "latitude": 49.3997178,
+      "longitude": 24.5831629,
+      "name": "Приозерне"
+    },
+    {
+      "id": "uz-station-3943",
+      "latitude": 50.6712625,
+      "longitude": 25.2952967,
+      "name": "Промінь"
+    },
+    {
+      "id": "uz-station-3944",
+      "latitude": 50.78216,
+      "longitude": 25.3597,
+      "name": "Промислова"
+    },
+    {
+      "id": "uz-station-3945",
+      "latitude": 49.4167038,
+      "longitude": 25.684792,
+      "name": "Прошова"
+    },
+    {
+      "id": "uz-station-3946",
+      "latitude": 48.4371163,
+      "longitude": 25.4650211,
+      "name": "Прутівка"
+    },
+    {
+      "id": "uz-station-3947",
+      "latitude": 50.3046915,
+      "longitude": 25.6280994,
+      "name": "Птича"
+    },
+    {
+      "id": "uz-station-3948",
+      "latitude": 49.3810615,
+      "longitude": 24.687232,
+      "name": "Пуків"
+    },
+    {
+      "id": "uz-station-3949",
+      "latitude": 48.5853152,
+      "longitude": 22.2755663,
+      "name": "Пункт МПРВ"
+    },
+    {
+      "id": "uz-station-395",
+      "latitude": 50.2293088,
+      "longitude": 28.7427359,
+      "name": "Бистра"
+    },
+    {
+      "id": "uz-station-3950",
+      "latitude": 49.3791598,
+      "longitude": 24.6455956,
+      "name": "Путятинці"
+    },
+    {
+      "id": "uz-station-3952",
+      "latitude": 50.232922,
+      "longitude": 23.637011,
+      "name": "Рава-Руська"
+    },
+    {
+      "id": "uz-station-3953",
+      "latitude": 50.2842251,
+      "longitude": 24.6253095,
+      "name": "Радехів"
+    },
+    {
+      "id": "uz-station-3954",
+      "latitude": 50.1190162,
+      "longitude": 25.2609255,
+      "name": "Радивилів"
+    },
+    {
+      "id": "uz-station-3955",
+      "latitude": 49.5081987,
+      "longitude": 23.2676482,
+      "name": "Радловичі"
+    },
+    {
+      "id": "uz-station-3956",
+      "latitude": 49.2899757,
+      "longitude": 23.7508487,
+      "name": "Райлів"
+    },
+    {
+      "id": "uz-station-3957",
+      "latitude": 49.5062341,
+      "longitude": 23.2562113,
+      "name": "Райлівка"
+    },
+    {
+      "id": "uz-station-3958",
+      "latitude": 49.0018298,
+      "longitude": 24.1066217,
+      "name": "Раків"
+    },
+    {
+      "id": "uz-station-3959",
+      "latitude": 48.582683,
+      "longitude": 24.9462879,
+      "name": "Раківчик"
+    },
+    {
+      "id": "uz-station-396",
+      "latitude": 50.175843,
+      "longitude": 28.7064476,
+      "name": "Пряжів"
+    },
+    {
+      "id": "uz-station-3960",
+      "latitude": 51.306359,
+      "longitude": 25.9985874,
+      "name": "Рафалівка"
+    },
+    {
+      "id": "uz-station-3961",
+      "latitude": 48.054648,
+      "longitude": 24.208959,
+      "name": "Рахів"
+    },
+    {
+      "id": "uz-station-3962",
+      "latitude": 48.996884,
+      "longitude": 24.0348268,
+      "name": "Рахиня"
+    },
+    {
+      "id": "uz-station-3963",
+      "latitude": 50.7054291,
+      "longitude": 26.2800742,
+      "name": "Решуцьк"
+    },
+    {
+      "id": "uz-station-3966",
+      "latitude": 49.4080057,
+      "longitude": 23.5763749,
+      "name": "Рихтичі"
+    },
+    {
+      "id": "uz-station-3967",
+      "latitude": 49.3994788,
+      "longitude": 24.6212989,
+      "name": "Рогатин"
+    },
+    {
+      "id": "uz-station-3968",
+      "latitude": 50.7032803,
+      "longitude": 26.1309814,
+      "name": "Рогачів"
+    },
+    {
+      "id": "uz-station-3969",
+      "latitude": 49.7932114,
+      "longitude": 23.5116117,
+      "name": "Родатичі"
+    },
+    {
+      "id": "uz-station-397",
+      "latitude": 50.1077887,
+      "longitude": 28.6646161,
+      "name": "Кодня"
+    },
+    {
+      "id": "uz-station-3971",
+      "latitude": 49.5661548,
+      "longitude": 22.8300619,
+      "name": "Рожеве"
+    },
+    {
+      "id": "uz-station-3972",
+      "latitude": 50.9096935,
+      "longitude": 25.2607231,
+      "name": "Рожище"
+    },
+    {
+      "id": "uz-station-3973",
+      "latitude": 49.0002239,
+      "longitude": 24.1598992,
+      "name": "Рожнятів"
+    },
+    {
+      "id": "uz-station-3974",
+      "latitude": 50.9163464,
+      "longitude": 26.4722013,
+      "name": "Рокитне"
+    },
+    {
+      "id": "uz-station-3975",
+      "latitude": 48.1949339,
+      "longitude": 23.1783008,
+      "name": "Рокосово"
+    },
+    {
+      "id": "uz-station-3976",
+      "latitude": 49.5347859,
+      "longitude": 25.8028201,
+      "name": "Романівка"
+    },
+    {
+      "id": "uz-station-3977",
+      "latitude": 50.7813573,
+      "longitude": 25.8147812,
+      "name": "Ромашківка"
+    },
+    {
+      "id": "uz-station-3979",
+      "latitude": 49.554171,
+      "longitude": 26.0578752,
+      "name": "Росохуватець"
+    },
+    {
+      "id": "uz-station-398",
+      "latitude": 50.0127804,
+      "longitude": 28.6359937,
+      "name": "Рея"
+    },
+    {
+      "id": "uz-station-3981",
+      "latitude": 49.9589849,
+      "longitude": 24.2328136,
+      "name": "Руданьці"
+    },
+    {
+      "id": "uz-station-3982",
+      "latitude": 49.6412631,
+      "longitude": 23.4985853,
+      "name": "Рудки"
+    },
+    {
+      "id": "uz-station-3983",
+      "latitude": 49.8382704,
+      "longitude": 23.9234042,
+      "name": "Рудне"
+    },
+    {
+      "id": "uz-station-3984",
+      "latitude": 50.2229187,
+      "longitude": 25.4978945,
+      "name": "Рудня-Почаївська"
+    },
+    {
+      "id": "uz-station-3985",
+      "latitude": 48.043529,
+      "longitude": 23.518298,
+      "name": "Руське Поле"
+    },
+    {
+      "id": "uz-station-3986",
+      "latitude": 49.8758345,
+      "longitude": 23.9558339,
+      "name": "Рясне"
+    },
+    {
+      "id": "uz-station-3987",
+      "latitude": 48.951019,
+      "longitude": 22.538075,
+      "name": "Сіль"
+    },
+    {
+      "id": "uz-station-3989",
+      "latitude": 48.5784196,
+      "longitude": 24.8117153,
+      "name": "Саджавка"
+    },
+    {
+      "id": "uz-station-399",
+      "latitude": 49.9183275,
+      "longitude": 28.59708,
+      "name": "Бердичів-Жит."
+    },
+    {
+      "id": "uz-station-3990",
+      "latitude": 49.5167732,
+      "longitude": 23.21262,
+      "name": "Самбір"
+    },
+    {
+      "id": "uz-station-3991",
+      "latitude": 50.0830893,
+      "longitude": 24.3377328,
+      "name": "Сапіжанка"
+    },
+    {
+      "id": "uz-station-3992",
+      "latitude": 48.091072,
+      "longitude": 23.076884,
+      "name": "Сасово-Закарпат."
+    },
+    {
+      "id": "uz-station-3993",
+      "latitude": 49.0342104,
+      "longitude": 23.9074945,
+      "name": "Свіча"
+    },
+    {
+      "id": "uz-station-3994",
+      "latitude": 48.5516243,
+      "longitude": 22.9879961,
+      "name": "Свалява"
+    },
+    {
+      "id": "uz-station-3995",
+      "latitude": 48.2308325,
+      "longitude": 24.3284739,
+      "name": "Свидовець"
+    },
+    {
+      "id": "uz-station-3996",
+      "latitude": 50.1618346,
+      "longitude": 24.4609308,
+      "name": "Селець Беньків."
+    },
+    {
+      "id": "uz-station-3997",
+      "latitude": 49.2781927,
+      "longitude": 24.4545794,
+      "name": "Село Чернів"
+    },
+    {
+      "id": "uz-station-3998",
+      "latitude": 49.6785296,
+      "longitude": 23.9062275,
+      "name": "Семенівка"
+    },
+    {
+      "id": "uz-station-3999",
+      "latitude": 50.5266808,
+      "longitude": 25.0296056,
+      "name": "Сенкевичівка"
+    },
+    {
+      "id": "uz-station-400",
+      "latitude": 49.8895725,
+      "longitude": 28.6131692,
+      "name": "Бердичів"
+    },
+    {
+      "id": "uz-station-4000",
+      "latitude": 49.787454,
+      "longitude": 24.0742252,
+      "name": "Сихів"
+    },
+    {
+      "id": "uz-station-4002",
+      "latitude": 49.8553393,
+      "longitude": 24.735837,
+      "name": "Скваржава"
+    },
+    {
+      "id": "uz-station-4003",
+      "latitude": 49.5325221,
+      "longitude": 22.9709965,
+      "name": "Скелівка"
+    },
+    {
+      "id": "uz-station-4004",
+      "latitude": 49.8210482,
+      "longitude": 23.9349374,
+      "name": "Скнилів"
+    },
+    {
+      "id": "uz-station-4005",
+      "latitude": 49.0341422,
+      "longitude": 23.5045841,
+      "name": "Сколе"
+    },
+    {
+      "id": "uz-station-4006",
+      "latitude": 48.7263325,
+      "longitude": 23.2637566,
+      "name": "Скотарське"
+    },
+    {
+      "id": "uz-station-4007",
+      "latitude": 48.8486006,
+      "longitude": 23.4446227,
+      "name": "Славсько"
+    },
+    {
+      "id": "uz-station-4009",
+      "latitude": 49.5372689,
+      "longitude": 22.8743076,
+      "name": "Слохиня"
+    },
+    {
+      "id": "uz-station-401",
+      "latitude": 49.8599358,
+      "longitude": 28.6704179,
+      "name": "Іванковці"
+    },
+    {
+      "id": "uz-station-4011",
+      "latitude": 48.4293241,
+      "longitude": 25.505161,
+      "name": "Снятин"
+    },
+    {
+      "id": "uz-station-4012",
+      "latitude": 49.4532288,
+      "longitude": 23.0323648,
+      "name": "Созань"
+    },
+    {
+      "id": "uz-station-4013",
+      "latitude": 50.4648285,
+      "longitude": 24.2570874,
+      "name": "Сокаль"
+    },
+    {
+      "id": "uz-station-4014",
+      "latitude": 48.115891,
+      "longitude": 23.388788,
+      "name": "Сокирниця"
+    },
+    {
+      "id": "uz-station-4015",
+      "latitude": 49.083118,
+      "longitude": 22.887824,
+      "name": "Соколики"
+    },
+    {
+      "id": "uz-station-4016",
+      "latitude": 47.9498028,
+      "longitude": 23.8770301,
+      "name": "Солотвино-1"
+    },
+    {
+      "id": "uz-station-4017",
+      "latitude": 47.9604737,
+      "longitude": 23.8777113,
+      "name": "Солотвино-2"
+    },
+    {
+      "id": "uz-station-4018",
+      "latitude": 50.2921241,
+      "longitude": 24.2631429,
+      "name": "Соснівка"
+    },
+    {
+      "id": "uz-station-4019",
+      "latitude": 49.4428514,
+      "longitude": 23.0033128,
+      "name": "Старий Самбір"
+    },
+    {
+      "id": "uz-station-402",
+      "latitude": 49.8037518,
+      "longitude": 28.7213287,
+      "name": "Глуховці"
+    },
+    {
+      "id": "uz-station-4021",
+      "latitude": 49.7451503,
+      "longitude": 23.8487141,
+      "name": "Ставчани"
+    },
+    {
+      "id": "uz-station-4023",
+      "latitude": 49.6999064,
+      "longitude": 24.1934349,
+      "name": "Старе Село"
+    },
+    {
+      "id": "uz-station-4024",
+      "latitude": 49.5045835,
+      "longitude": 22.7584281,
+      "name": "Стар'ява"
+    },
+    {
+      "id": "uz-station-4025",
+      "latitude": 48.096951,
+      "longitude": 23.417966,
+      "name": "Стеблівка"
+    },
+    {
+      "id": "uz-station-4026",
+      "latitude": 51.2411525,
+      "longitude": 24.8999654,
+      "name": "Стебле"
+    },
+    {
+      "id": "uz-station-4027",
+      "latitude": 49.2957369,
+      "longitude": 23.546605,
+      "name": "Стебник"
+    },
+    {
+      "id": "uz-station-4028",
+      "latitude": 49.6481946,
+      "longitude": 25.6782275,
+      "name": "Стегниківці"
+    },
+    {
+      "id": "uz-station-4029",
+      "latitude": 48.618282,
+      "longitude": 25.687577,
+      "name": "Стефанешти"
+    },
+    {
+      "id": "uz-station-403",
+      "latitude": 49.7801725,
+      "longitude": 28.7422935,
+      "name": "Каолінова"
+    },
+    {
+      "id": "uz-station-4030",
+      "latitude": 49.1276478,
+      "longitude": 23.6746429,
+      "name": "Стинава Нижня"
+    },
+    {
+      "id": "uz-station-4032",
+      "latitude": 50.3779309,
+      "longitude": 24.6667184,
+      "name": "Стоянів"
+    },
+    {
+      "id": "uz-station-4033",
+      "latitude": 49.3364588,
+      "longitude": 22.9895519,
+      "name": "Стрілки"
+    },
+    {
+      "id": "uz-station-4035",
+      "latitude": 48.387543,
+      "longitude": 22.566093,
+      "name": "Страбичово"
+    },
+    {
+      "id": "uz-station-4036",
+      "latitude": 49.5681431,
+      "longitude": 25.8203155,
+      "name": "Стриївка"
+    },
+    {
+      "id": "uz-station-4037",
+      "latitude": 49.3034958,
+      "longitude": 23.9993119,
+      "name": "Стриганці"
+    },
+    {
+      "id": "uz-station-4038",
+      "latitude": 49.2596139,
+      "longitude": 23.8415948,
+      "name": "Стрий"
+    },
+    {
+      "id": "uz-station-404",
+      "latitude": 49.7570711,
+      "longitude": 28.7831771,
+      "name": "Козятин-2"
+    },
+    {
+      "id": "uz-station-4040",
+      "latitude": 48.512547,
+      "longitude": 22.245161,
+      "name": "Струмківка"
+    },
+    {
+      "id": "uz-station-4041",
+      "latitude": 49.8000306,
+      "longitude": 23.38125,
+      "name": "Судова Вишня"
+    },
+    {
+      "id": "uz-station-4042",
+      "latitude": 49.5514728,
+      "longitude": 26.0846482,
+      "name": "Супранівка"
+    },
+    {
+      "id": "uz-station-4043",
+      "latitude": 49.5332557,
+      "longitude": 23.0227963,
+      "name": "Сусідовичі"
+    },
+    {
+      "id": "uz-station-4044",
+      "latitude": 49.8351038,
+      "longitude": 23.8392162,
+      "name": "Суховоля"
+    },
+    {
+      "id": "uz-station-4045",
+      "latitude": 49.023168,
+      "longitude": 22.9019721,
+      "name": "Сянки"
+    },
+    {
+      "id": "uz-station-4046",
+      "latitude": 48.6894406,
+      "longitude": 24.6139802,
+      "name": "Тарновиця"
+    },
+    {
+      "id": "uz-station-4047",
+      "latitude": 49.2435944,
+      "longitude": 24.553458,
+      "name": "Тенетники"
+    },
+    {
+      "id": "uz-station-4048",
+      "latitude": 49.2987415,
+      "longitude": 25.696344,
+      "name": "Теребовля"
+    },
+    {
+      "id": "uz-station-4049",
+      "latitude": 47.995719,
+      "longitude": 23.702157,
+      "name": "Тересва"
+    },
+    {
+      "id": "uz-station-405",
+      "latitude": 49.748118,
+      "longitude": 28.7907924,
+      "name": "Залізничне"
+    },
+    {
+      "id": "uz-station-4051",
+      "latitude": 49.4045159,
+      "longitude": 22.9851849,
+      "name": "Терешів Спас"
+    },
+    {
+      "id": "uz-station-4052",
+      "latitude": 48.8268041,
+      "longitude": 23.3811743,
+      "name": "Тернавка"
+    },
+    {
+      "id": "uz-station-4053",
+      "latitude": 49.5660574,
+      "longitude": 25.593338,
+      "name": "Тернопіль Вант.П."
+    },
+    {
+      "id": "uz-station-4054",
+      "latitude": 49.5538981,
+      "longitude": 25.6008397,
+      "name": "Тернопіль-Пас."
+    },
+    {
+      "id": "uz-station-4055",
+      "latitude": 48.1783372,
+      "longitude": 25.9072963,
+      "name": "Тисівці"
+    },
+    {
+      "id": "uz-station-4056",
+      "latitude": 48.7589545,
+      "longitude": 24.6813834,
+      "name": "Тисменчани"
+    },
+    {
+      "id": "uz-station-4057",
+      "latitude": 48.576819,
+      "longitude": 24.892113,
+      "name": "Товмачик"
+    },
+    {
+      "id": "uz-station-4058",
+      "latitude": 48.8532569,
+      "longitude": 25.7228071,
+      "name": "Товсте"
+    },
+    {
+      "id": "uz-station-406",
+      "latitude": 49.7054714,
+      "longitude": 28.8305712,
+      "name": "Козятин-1"
+    },
+    {
+      "id": "uz-station-4060",
+      "latitude": 49.0085312,
+      "longitude": 24.7146619,
+      "name": "Тос"
+    },
+    {
+      "id": "uz-station-4061",
+      "latitude": 51.0090295,
+      "longitude": 25.1354313,
+      "name": "Трилісці"
+    },
+    {
+      "id": "uz-station-4062",
+      "latitude": 51.2884967,
+      "longitude": 25.3374987,
+      "name": "Троянівка"
+    },
+    {
+      "id": "uz-station-4063",
+      "latitude": 49.2828074,
+      "longitude": 23.5121163,
+      "name": "Трускавець"
+    },
+    {
+      "id": "uz-station-4064",
+      "latitude": 51.0796919,
+      "longitude": 24.5327667,
+      "name": "Турійськ"
+    },
+    {
+      "id": "uz-station-4065",
+      "latitude": 49.1522799,
+      "longitude": 23.0244103,
+      "name": "Турка"
+    },
+    {
+      "id": "uz-station-4066",
+      "latitude": 50.2564994,
+      "longitude": 25.5580766,
+      "name": "Турки"
+    },
+    {
+      "id": "uz-station-4067",
+      "latitude": 49.4667771,
+      "longitude": 23.0794557,
+      "name": "Торчиновичі"
+    },
+    {
+      "id": "uz-station-4068",
+      "latitude": 49.1224601,
+      "longitude": 24.7702393,
+      "name": "Тустань"
+    },
+    {
+      "id": "uz-station-4069",
+      "latitude": 49.675519,
+      "longitude": 25.1593455,
+      "name": "Тустоголови"
+    },
+    {
+      "id": "uz-station-4070",
+      "latitude": 51.3301677,
+      "longitude": 26.4687268,
+      "name": "Тутовичі"
+    },
+    {
+      "id": "uz-station-4071",
+      "latitude": 48.9199827,
+      "longitude": 23.4779885,
+      "name": "Тухля"
+    },
+    {
+      "id": "uz-station-4072",
+      "latitude": 49.8071103,
+      "longitude": 23.0865846,
+      "name": "Тщенець"
+    },
+    {
+      "id": "uz-station-4073",
+      "latitude": 48.014805,
+      "longitude": 23.57686,
+      "name": "Тячів"
+    },
+    {
+      "id": "uz-station-4074",
+      "latitude": 49.3199386,
+      "longitude": 23.8927208,
+      "name": "Угерсько"
+    },
+    {
+      "id": "uz-station-4075",
+      "latitude": 48.9525895,
+      "longitude": 24.7121062,
+      "name": "Угринів"
+    },
+    {
+      "id": "uz-station-4077",
+      "latitude": 48.609139,
+      "longitude": 22.300839,
+      "name": "Ужгород"
+    },
+    {
+      "id": "uz-station-4078",
+      "latitude": 48.5864055,
+      "longitude": 22.2679943,
+      "name": "Ужгород-2"
+    },
+    {
+      "id": "uz-station-4079",
+      "latitude": 50.4983775,
+      "longitude": 26.1041023,
+      "name": "Ульбарів"
+    },
+    {
+      "id": "uz-station-4080",
+      "latitude": 50.5514531,
+      "longitude": 24.2923754,
+      "name": "Ульвовік"
+    },
+    {
+      "id": "uz-station-4081",
+      "latitude": 50.8622679,
+      "longitude": 24.164701,
+      "name": "Устилуг"
+    },
+    {
+      "id": "uz-station-4082",
+      "latitude": 49.9246899,
+      "longitude": 24.6813065,
+      "name": "Утишків"
+    },
+    {
+      "id": "uz-station-4085",
+      "latitude": 49.531664,
+      "longitude": 22.8508269,
+      "name": "Хирів"
+    },
+    {
+      "id": "uz-station-4087",
+      "latitude": 49.6693975,
+      "longitude": 23.6045223,
+      "name": "Хишевичі"
+    },
+    {
+      "id": "uz-station-4088",
+      "latitude": 49.608682,
+      "longitude": 23.428582,
+      "name": "Хлопчиці"
+    },
+    {
+      "id": "uz-station-4090",
+      "latitude": 49.2925356,
+      "longitude": 23.9637034,
+      "name": "Ходовичі"
+    },
+    {
+      "id": "uz-station-4091",
+      "latitude": 49.4007798,
+      "longitude": 24.3090326,
+      "name": "Ходорів"
+    },
+    {
+      "id": "uz-station-4092",
+      "latitude": 48.562247,
+      "longitude": 22.272263,
+      "name": "Холмок"
+    },
+    {
+      "id": "uz-station-4093",
+      "latitude": 49.8162118,
+      "longitude": 23.2649941,
+      "name": "Хоросниця"
+    },
+    {
+      "id": "uz-station-4094",
+      "latitude": 49.1955256,
+      "longitude": 25.909123,
+      "name": "Хоростків"
+    },
+    {
+      "id": "uz-station-4096",
+      "latitude": 48.890954,
+      "longitude": 24.741748,
+      "name": "Хриплин"
+    },
+    {
+      "id": "uz-station-4097",
+      "latitude": 48.1616314,
+      "longitude": 23.2977558,
+      "name": "Хуст"
+    },
+    {
+      "id": "uz-station-4098",
+      "latitude": 49.6285427,
+      "longitude": 25.4194188,
+      "name": "Цебрів"
+    },
+    {
+      "id": "uz-station-4099",
+      "latitude": 48.489904,
+      "longitude": 22.237498,
+      "name": "Цеглівка"
+    },
+    {
+      "id": "uz-station-4100",
+      "latitude": 48.999799,
+      "longitude": 24.596843,
+      "name": "Ценжів"
+    },
+    {
+      "id": "uz-station-4102",
+      "latitude": 50.7731619,
+      "longitude": 25.8839111,
+      "name": "Цумань"
+    },
+    {
+      "id": "uz-station-4103",
+      "latitude": 49.8345055,
+      "longitude": 23.7065227,
+      "name": "Цунів"
+    },
+    {
+      "id": "uz-station-4104",
+      "latitude": 48.7320187,
+      "longitude": 24.6547294,
+      "name": "Цуцилів"
+    },
+    {
+      "id": "uz-station-4106",
+      "latitude": 48.2394872,
+      "longitude": 25.9871295,
+      "name": "Чагор"
+    },
+    {
+      "id": "uz-station-4107",
+      "latitude": 51.2995861,
+      "longitude": 25.83443,
+      "name": "Чарторийськ"
+    },
+    {
+      "id": "uz-station-4108",
+      "latitude": 51.3303971,
+      "longitude": 26.5026712,
+      "name": "Чемерне"
+    },
+    {
+      "id": "uz-station-4109",
+      "latitude": 50.3968986,
+      "longitude": 24.2291158,
+      "name": "Шептицький"
+    },
+    {
+      "id": "uz-station-4112",
+      "latitude": 49.5834165,
+      "longitude": 23.9018306,
+      "name": "Черкаси-Льв."
+    },
+    {
+      "id": "uz-station-4113",
+      "latitude": 49.292597,
+      "longitude": 24.434957,
+      "name": "Чернів"
+    },
+    {
+      "id": "uz-station-4114",
+      "latitude": 48.3012209,
+      "longitude": 25.9301873,
+      "name": "Чернівці"
+    },
+    {
+      "id": "uz-station-4115",
+      "latitude": 48.2654505,
+      "longitude": 25.9576477,
+      "name": "Чернівці-Півден."
+    },
+    {
+      "id": "uz-station-4116",
+      "latitude": 48.3173127,
+      "longitude": 25.9183895,
+      "name": "Чернівці-Північ."
+    },
+    {
+      "id": "uz-station-4117",
+      "latitude": 48.071057,
+      "longitude": 23.056205,
+      "name": "Чорнотисів"
+    },
+    {
+      "id": "uz-station-4118",
+      "latitude": 48.1294555,
+      "longitude": 22.8069875,
+      "name": "Четово"
+    },
+    {
+      "id": "uz-station-4119",
+      "latitude": 48.4927341,
+      "longitude": 22.8480864,
+      "name": "Чинадійово II"
+    },
+    {
+      "id": "uz-station-4120",
+      "latitude": 48.4326976,
+      "longitude": 22.2054955,
+      "name": "Чоп-Пас."
+    },
+    {
+      "id": "uz-station-4121",
+      "latitude": 48.4316984,
+      "longitude": 22.2190967,
+      "name": "Чоп-Перев."
+    },
+    {
+      "id": "uz-station-4122",
+      "latitude": 48.136171,
+      "longitude": 23.080442,
+      "name": "Чорна Гора"
+    },
+    {
+      "id": "uz-station-4125",
+      "latitude": 49.0271553,
+      "longitude": 25.7888847,
+      "name": "Чортків"
+    },
+    {
+      "id": "uz-station-4127",
+      "latitude": 49.7668521,
+      "longitude": 25.8475147,
+      "name": "Шили"
+    },
+    {
+      "id": "uz-station-4128",
+      "latitude": 49.9757168,
+      "longitude": 23.5333837,
+      "name": "Шкло-Старжиська"
+    },
+    {
+      "id": "uz-station-4129",
+      "latitude": 48.8829409,
+      "longitude": 22.448086,
+      "name": "Школа-Інтернат"
+    },
+    {
+      "id": "uz-station-4130",
+      "latitude": 49.593995,
+      "longitude": 25.6678378,
+      "name": "Шляхтинці"
+    },
+    {
+      "id": "uz-station-4132",
+      "latitude": 49.0081706,
+      "longitude": 22.817839,
+      "name": "Щербин"
+    },
+    {
+      "id": "uz-station-4133",
+      "latitude": 49.6465422,
+      "longitude": 23.8594292,
+      "name": "Щирець І"
+    },
+    {
+      "id": "uz-station-4134",
+      "latitude": 49.6558408,
+      "longitude": 23.870086,
+      "name": "Щирець ІІ"
+    },
+    {
+      "id": "uz-station-4135",
+      "latitude": 49.1182966,
+      "longitude": 22.9584249,
+      "name": "Яблонка"
+    },
+    {
+      "id": "uz-station-4136",
+      "latitude": 49.0134983,
+      "longitude": 23.9373207,
+      "name": "Яворів-Долинський"
+    },
+    {
+      "id": "uz-station-4137",
+      "latitude": 49.1869026,
+      "longitude": 23.0724149,
+      "name": "Явора"
+    },
+    {
+      "id": "uz-station-4140",
+      "latitude": 48.4283615,
+      "longitude": 24.5647204,
+      "name": "Ямна"
+    },
+    {
+      "id": "uz-station-4141",
+      "latitude": 48.9854923,
+      "longitude": 24.7110865,
+      "name": "Ямниця"
+    },
+    {
+      "id": "uz-station-4142",
+      "latitude": 49.9356572,
+      "longitude": 23.5824966,
+      "name": "Янтарна"
+    },
+    {
+      "id": "uz-station-4143",
+      "latitude": 48.44893,
+      "longitude": 24.552394,
+      "name": "Яремче"
+    },
+    {
+      "id": "uz-station-4144",
+      "latitude": 49.6629838,
+      "longitude": 25.216289,
+      "name": "Ярчівці"
+    },
+    {
+      "id": "uz-station-4145",
+      "latitude": 49.8045355,
+      "longitude": 24.85425,
+      "name": "Ясенівці"
+    },
+    {
+      "id": "uz-station-4146",
+      "latitude": 49.2759906,
+      "longitude": 22.979474,
+      "name": "Ясениця"
+    },
+    {
+      "id": "uz-station-4147",
+      "latitude": 48.2562501,
+      "longitude": 24.3539082,
+      "name": "Ясиня"
+    },
+    {
+      "id": "uz-station-4148",
+      "latitude": 49.4036231,
+      "longitude": 25.0046705,
+      "name": "Жовновка"
+    },
+    {
+      "id": "uz-station-4149",
+      "latitude": 51.2114539,
+      "longitude": 24.6467113,
+      "name": "Фасти"
+    },
+    {
+      "id": "uz-station-4154",
+      "latitude": 49.4471202,
+      "longitude": 25.2895245,
+      "name": "Веснівка"
+    },
+    {
+      "id": "uz-station-4579",
+      "latitude": 49.5082405,
+      "longitude": 23.2882261,
+      "name": "Кульчиці"
+    },
+    {
+      "id": "uz-station-458",
+      "latitude": 50.1970848,
+      "longitude": 27.100125,
+      "name": "4 км"
+    },
+    {
+      "id": "uz-station-4586",
+      "latitude": 50.1043327,
+      "longitude": 23.8554417,
+      "name": "Заріччя (2)"
+    },
+    {
+      "id": "uz-station-4588",
+      "latitude": 50.8087244,
+      "longitude": 25.4028482,
+      "name": "Дачне"
+    },
+    {
+      "id": "uz-station-459",
+      "latitude": 50.1967798,
+      "longitude": 27.0657158,
+      "name": "Шепетівка"
+    },
+    {
+      "id": "uz-station-4603",
+      "latitude": 48.489705,
+      "longitude": 25.2454662,
+      "name": "Борщів"
+    },
+    {
+      "id": "uz-station-4627",
+      "latitude": 51.227286,
+      "longitude": 24.7956276,
+      "name": "Білин-Волинський"
+    },
+    {
+      "id": "uz-station-4628",
+      "latitude": 51.2857423,
+      "longitude": 25.2695203,
+      "name": "Майдан"
+    },
+    {
+      "id": "uz-station-4629",
+      "latitude": 51.2933242,
+      "longitude": 25.7889891,
+      "name": "Медвежка"
+    },
+    {
+      "id": "uz-station-4630",
+      "latitude": 51.2630696,
+      "longitude": 25.0510168,
+      "name": "Луківка"
+    },
+    {
+      "id": "uz-station-4631",
+      "latitude": 49.5846745,
+      "longitude": 25.5733824,
+      "name": "Біла"
+    },
+    {
+      "id": "uz-station-4632",
+      "latitude": 49.2660963,
+      "longitude": 23.8988686,
+      "name": "Верчани"
+    },
+    {
+      "id": "uz-station-4665",
+      "latitude": 50.4850366,
+      "longitude": 26.0660505,
+      "name": "Квітневе"
+    },
+    {
+      "id": "uz-station-4667",
+      "latitude": 48.4659501,
+      "longitude": 22.2261143,
+      "name": "Дачне"
+    },
+    {
+      "id": "uz-station-4668",
+      "latitude": 48.992158,
+      "longitude": 22.706337,
+      "name": "Ставне"
+    },
+    {
+      "id": "uz-station-4691",
+      "latitude": 49.5710393,
+      "longitude": 25.6118774,
+      "name": "СТРІЛКА 133 КМ"
+    },
+    {
+      "id": "uz-station-4693",
+      "latitude": 49.4382733,
+      "longitude": 29.2948079,
+      "name": "Погребище 1"
+    },
+    {
+      "id": "uz-station-4965",
+      "latitude": 47.9398213,
+      "longitude": 24.1797066,
+      "name": "Ділове"
+    },
+    {
+      "id": "uz-station-4966",
+      "latitude": 47.9987055,
+      "longitude": 24.1973726,
+      "name": "Берлебаш"
+    },
+    {
+      "id": "uz-station-5000",
+      "latitude": 47.9690225,
+      "longitude": 24.199748,
+      "name": "Центр Європи"
+    },
+    {
+      "id": "uz-station-5001",
+      "latitude": 49.836294,
+      "longitude": 23.9949131,
+      "name": "Львів-Приміський"
+    },
+    {
+      "id": "uz-station-635",
+      "latitude": 49.9451803,
+      "longitude": 28.5122179,
+      "name": "Райки"
+    },
+    {
+      "id": "uz-station-636",
+      "latitude": 49.9535903,
+      "longitude": 28.4693985,
+      "name": "Мирославка"
+    },
+    {
+      "id": "uz-station-637",
+      "latitude": 49.9479926,
+      "longitude": 28.4090135,
+      "name": "Демчин"
+    },
+    {
+      "id": "uz-station-638",
+      "latitude": 49.9594441,
+      "longitude": 28.3621405,
+      "name": "Рачки"
+    },
+    {
+      "id": "uz-station-639",
+      "latitude": 49.9711604,
+      "longitude": 28.2933316,
+      "name": "Михайленки"
+    },
+    {
+      "id": "uz-station-640",
+      "latitude": 49.9845442,
+      "longitude": 28.2411609,
+      "name": "Вакуленчук"
+    },
+    {
+      "id": "uz-station-641",
+      "latitude": 50.018678,
+      "longitude": 28.145799,
+      "name": "Чуднів-Вол."
+    },
+    {
+      "id": "uz-station-642",
+      "latitude": 50.0316465,
+      "longitude": 28.0537632,
+      "name": "Довбище"
+    },
+    {
+      "id": "uz-station-643",
+      "latitude": 50.0525533,
+      "longitude": 27.9558224,
+      "name": "Разіне"
+    },
+    {
+      "id": "uz-station-644",
+      "latitude": 50.0632571,
+      "longitude": 27.8704122,
+      "name": "Гордіївка"
+    },
+    {
+      "id": "uz-station-645",
+      "latitude": 50.0752346,
+      "longitude": 27.8004179,
+      "name": "Печанівка"
+    },
+    {
+      "id": "uz-station-646",
+      "latitude": 50.0845543,
+      "longitude": 27.7251978,
+      "name": "Колодяжний"
+    },
+    {
+      "id": "uz-station-647",
+      "latitude": 50.0997667,
+      "longitude": 27.6686781,
+      "name": "Миропіль"
+    },
+    {
+      "id": "uz-station-648",
+      "latitude": 50.1100321,
+      "longitude": 27.5781209,
+      "name": "Блидні"
+    },
+    {
+      "id": "uz-station-649",
+      "latitude": 50.1380176,
+      "longitude": 27.5247878,
+      "name": "Понінка"
+    },
+    {
+      "id": "uz-station-650",
+      "latitude": 50.1396161,
+      "longitude": 27.4881715,
+      "name": "Полонне"
+    },
+    {
+      "id": "uz-station-651",
+      "latitude": 50.1311192,
+      "longitude": 27.3918063,
+      "name": "Ганнусине"
+    },
+    {
+      "id": "uz-station-652",
+      "latitude": 50.1373048,
+      "longitude": 27.3486939,
+      "name": "Поляни"
+    },
+    {
+      "id": "uz-station-653",
+      "latitude": 50.1418452,
+      "longitude": 27.3205125,
+      "name": "Новичі"
+    },
+    {
+      "id": "uz-station-654",
+      "latitude": 50.1507421,
+      "longitude": 27.2443164,
+      "name": "Хролин"
+    },
+    {
+      "id": "uz-station-655",
+      "latitude": 50.1675561,
+      "longitude": 27.1743571,
+      "name": "Бриківський"
+    },
+    {
+      "id": "uz-station-656",
+      "latitude": 50.1802649,
+      "longitude": 27.1322102,
+      "name": "Судилків"
+    },
+    {
+      "id": "uz-station-657",
+      "latitude": 50.236192,
+      "longitude": 26.985352,
+      "name": "Кам'янка"
+    },
+    {
+      "id": "uz-station-658",
+      "latitude": 50.2571822,
+      "longitude": 26.9540716,
+      "name": "Цвітоха"
+    },
+    {
+      "id": "uz-station-659",
+      "latitude": 50.3207153,
+      "longitude": 26.8851079,
+      "name": "Славута"
+    },
+    {
+      "id": "uz-station-660",
+      "latitude": 50.331896,
+      "longitude": 26.8244098,
+      "name": "Баран'є"
+    },
+    {
+      "id": "uz-station-661",
+      "latitude": 50.3498236,
+      "longitude": 26.7705492,
+      "name": "Колом`є"
+    },
+    {
+      "id": "uz-station-662",
+      "latitude": 50.3616282,
+      "longitude": 26.7002548,
+      "name": "Кривин"
+    },
+    {
+      "id": "uz-station-663",
+      "latitude": 50.3838136,
+      "longitude": 26.6027128,
+      "name": "Бадівка"
+    },
+    {
+      "id": "uz-station-664",
+      "latitude": 50.4150341,
+      "longitude": 26.5574657,
+      "name": "Могиляни"
+    },
+    {
+      "id": "uz-station-665",
+      "latitude": 50.4152,
+      "longitude": 26.557577,
+      "name": "Острог"
+    },
+    {
+      "id": "uz-station-666",
+      "latitude": 50.445697,
+      "longitude": 26.4217332,
+      "name": "Украінка"
+    },
+    {
+      "id": "uz-station-667",
+      "latitude": 50.4616267,
+      "longitude": 26.3612662,
+      "name": "Івачків"
+    },
+    {
+      "id": "uz-station-668",
+      "latitude": 50.4751513,
+      "longitude": 26.3214473,
+      "name": "Семилітка"
+    },
+    {
+      "id": "uz-station-669",
+      "latitude": 50.5079605,
+      "longitude": 26.2675946,
+      "name": "Здолбунів-Півд."
+    },
+    {
+      "id": "uz-station-670",
+      "latitude": 50.5279901,
+      "longitude": 26.2569062,
+      "name": "Здолбунів-Пас."
+    },
+    {
+      "id": "uz-station-691",
+      "latitude": 50.1319837,
+      "longitude": 27.0598642,
+      "name": "ім. П'яскорського"
+    },
+    {
+      "id": "uz-station-692",
+      "latitude": 50.163195,
+      "longitude": 27.0766096,
+      "name": "Шепетівка-Под."
+    },
+    {
+      "id": "uz-station-704",
+      "latitude": 49.5292097,
+      "longitude": 26.1408224,
+      "name": "Підволочиськ"
+    },
+    {
+      "id": "uz-station-710",
+      "latitude": 49.7344816,
+      "longitude": 28.890012,
+      "name": "Плановий"
+    },
+    {
+      "id": "uz-station-711",
+      "latitude": 49.7278105,
+      "longitude": 28.9143216,
+      "name": "Махаринці"
+    },
+    {
+      "id": "uz-station-712",
+      "latitude": 49.718528,
+      "longitude": 28.9575422,
+      "name": "Садовий"
+    },
+    {
+      "id": "uz-station-713",
+      "latitude": 49.7021671,
+      "longitude": 29.0130629,
+      "name": "Роставиця"
+    },
+    {
+      "id": "uz-station-714",
+      "latitude": 49.6936156,
+      "longitude": 29.0733819,
+      "name": "Дерганівка"
+    },
+    {
+      "id": "uz-station-715",
+      "latitude": 49.6716489,
+      "longitude": 29.1017057,
+      "name": "Чернячий Хутір"
+    },
+    {
+      "id": "uz-station-716",
+      "latitude": 49.6453347,
+      "longitude": 29.2009036,
+      "name": "Зарудинці"
+    },
+    {
+      "id": "uz-station-717",
+      "latitude": 49.5867608,
+      "longitude": 29.2547752,
+      "name": "Староустенці"
+    },
+    {
+      "id": "uz-station-718",
+      "latitude": 49.5253462,
+      "longitude": 29.3045985,
+      "name": "Рось"
+    },
+    {
+      "id": "uz-station-719",
+      "latitude": 49.4928187,
+      "longitude": 29.3024254,
+      "name": "Ржевуська"
+    },
+    {
+      "id": "uz-station-721",
+      "latitude": 49.4237927,
+      "longitude": 29.3576542,
+      "name": "Розкопане"
+    },
+    {
+      "id": "uz-station-722",
+      "latitude": 49.4298718,
+      "longitude": 29.3926046,
+      "name": "Дзюнків"
+    },
+    {
+      "id": "uz-station-723",
+      "latitude": 49.4075401,
+      "longitude": 29.4287472,
+      "name": "Наказний пост"
+    },
+    {
+      "id": "uz-station-724",
+      "latitude": 49.3927152,
+      "longitude": 29.5279351,
+      "name": "Друцька"
+    },
+    {
+      "id": "uz-station-725",
+      "latitude": 49.374332,
+      "longitude": 29.647975,
+      "name": "Слобідський пост"
+    },
+    {
+      "id": "uz-station-726",
+      "latitude": 49.3666694,
+      "longitude": 29.7096171,
+      "name": "Тетіїв"
+    },
+    {
+      "id": "uz-station-727",
+      "latitude": 49.30699,
+      "longitude": 29.80761,
+      "name": "Денгофівка"
+    },
+    {
+      "id": "uz-station-728",
+      "latitude": 49.26047,
+      "longitude": 29.831811,
+      "name": "Високе"
+    },
+    {
+      "id": "uz-station-729",
+      "latitude": 49.236071,
+      "longitude": 29.892025,
+      "name": "Горошків"
+    },
+    {
+      "id": "uz-station-730",
+      "latitude": 49.2249308,
+      "longitude": 29.9406647,
+      "name": "Кривчунка"
+    },
+    {
+      "id": "uz-station-731",
+      "latitude": 49.243052,
+      "longitude": 30.097353,
+      "name": "Жашків"
+    },
+    {
+      "id": "uz-station-737",
+      "latitude": 50.1075993,
+      "longitude": 26.9839454,
+      "name": "Жилинці"
+    },
+    {
+      "id": "uz-station-738",
+      "latitude": 50.1080777,
+      "longitude": 26.9693654,
+      "name": "Плесна"
+    },
+    {
+      "id": "uz-station-739",
+      "latitude": 50.1146765,
+      "longitude": 26.9160933,
+      "name": "Припутні"
+    },
+    {
+      "id": "uz-station-740",
+      "latitude": 50.1072855,
+      "longitude": 26.8322021,
+      "name": "Ізяслав"
+    },
+    {
+      "id": "uz-station-741",
+      "latitude": 50.072465,
+      "longitude": 26.7869164,
+      "name": "Клубівка"
+    },
+    {
+      "id": "uz-station-742",
+      "latitude": 50.0566926,
+      "longitude": 26.7588951,
+      "name": "Клембівка"
+    },
+    {
+      "id": "uz-station-743",
+      "latitude": 50.0412008,
+      "longitude": 26.6986222,
+      "name": "Михнівка"
+    },
+    {
+      "id": "uz-station-744",
+      "latitude": 50.0330371,
+      "longitude": 26.6233631,
+      "name": "Білгородка"
+    },
+    {
+      "id": "uz-station-745",
+      "latitude": 50.0383202,
+      "longitude": 26.567287,
+      "name": "Двірецький"
+    },
+    {
+      "id": "uz-station-746",
+      "latitude": 50.0268213,
+      "longitude": 26.4950752,
+      "name": "Жижниківці"
+    },
+    {
+      "id": "uz-station-747",
+      "latitude": 50.0043978,
+      "longitude": 26.4252904,
+      "name": "Білогір'я"
+    },
+    {
+      "id": "uz-station-748",
+      "latitude": 49.9994243,
+      "longitude": 26.3814837,
+      "name": "Суховоля"
+    },
+    {
+      "id": "uz-station-749",
+      "latitude": 49.9874817,
+      "longitude": 26.3295642,
+      "name": "Вариводки"
+    },
+    {
+      "id": "uz-station-750",
+      "latitude": 49.9869878,
+      "longitude": 26.2724893,
+      "name": "Вільшаниця"
+    },
+    {
+      "id": "uz-station-751",
+      "latitude": 49.9554621,
+      "longitude": 26.2149478,
+      "name": "Лепесівка"
+    },
+    {
+      "id": "uz-station-752",
+      "latitude": 49.9096926,
+      "longitude": 26.1161203,
+      "name": "Юськівці"
+    },
+    {
+      "id": "uz-station-753",
+      "latitude": 49.8742014,
+      "longitude": 26.0833846,
+      "name": "Ланівці"
+    }
+  ],
+  "errors": []
+}

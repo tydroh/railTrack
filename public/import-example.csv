@@ -1,0 +1,4 @@
+﻿trainNumber;title;routeName;weekdays;validFrom;validTo;sequence;stationCode;arrival;departure
+DEMO-900;Тестовий маршрут;Львів — Стрий;1111111;2026-01-01;2028-12-31;1;LVIV;06:30;06:30
+DEMO-900;Тестовий маршрут;Львів — Стрий;1111111;2026-01-01;2028-12-31;2;PUSTOMYTY;06:55;06:57
+DEMO-900;Тестовий маршрут;Львів — Стрий;1111111;2026-01-01;2028-12-31;3;STRYI;07:45;07:45

@@ -1,0 +1,282 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum ScheduleStatus {
+  DRAFT
+  PUBLISHED
+}
+
+enum SourceKind {
+  DEMO
+  OFFICIAL
+  MANUAL
+}
+
+enum ChangeKind {
+  INFO
+  SCHEDULE
+  CANCEL
+  DELAY
+}
+
+model Station {
+  nameEn        String?
+  id            String         @id @default(cuid())
+  name          String
+  slug          String         @unique
+  code          String         @unique
+  region        String         @default("Львівська область")
+  aliases       String         @default("")
+  latitude      Float?
+  longitude     Float?
+  createdAt     DateTime       @default(now())
+  routeStops    RouteStop[]
+  favoritesFrom Favorite[]     @relation("FavoriteOrigin")
+  favoritesTo   Favorite[]     @relation("FavoriteDestination")
+  notices       ChangeNotice[]
+
+  @@index([name])
+}
+
+model Train {
+  id        String         @id @default(cuid())
+  number    String
+  title     String
+  type      String         @default("Приміський")
+  operator  String         @default("Приміське сполучення")
+  active    Boolean        @default(true)
+  routes    TrainRoute[]
+  schedules Schedule[]
+  notices   ChangeNotice[]
+
+  @@index([number])
+}
+
+model TrainRoute {
+  id        String      @id @default(cuid())
+  trainId   String
+  train     Train       @relation(fields: [trainId], references: [id], onDelete: Cascade)
+  name      String
+  stops     RouteStop[]
+  schedules Schedule[]
+  createdAt DateTime    @default(now())
+}
+
+model RouteStop {
+  id               String     @id @default(cuid())
+  routeId          String
+  route            TrainRoute @relation(fields: [routeId], references: [id], onDelete: Cascade)
+  stationId        String
+  station          Station    @relation(fields: [stationId], references: [id])
+  sequence         Int
+  arrivalMinutes   Int?
+  departureMinutes Int?
+  distanceKm       Float?
+
+  @@unique([routeId, sequence])
+  @@index([stationId])
+}
+
+model ServiceCalendar {
+  id         String              @id @default(cuid())
+  name       String
+  weekdays   String // Monday ... Sunday, e.g. 1111100
+  startsOn   DateTime            @db.Date
+  endsOn     DateTime            @db.Date
+  exceptions CalendarException[]
+  schedules  Schedule[]
+}
+
+model CalendarException {
+  id         String          @id @default(cuid())
+  calendarId String
+  calendar   ServiceCalendar @relation(fields: [calendarId], references: [id], onDelete: Cascade)
+  day        DateTime        @db.Date
+  operates   Boolean
+  note       String          @default("")
+
+  @@unique([calendarId, day])
+}
+
+model DataSource {
+  id        String         @id @default(cuid())
+  name      String
+  url       String?
+  kind      SourceKind     @default(MANUAL)
+  verified  Boolean        @default(false)
+  checkedAt DateTime?
+  schedules Schedule[]
+  events    ServiceEvent[]
+}
+
+model Schedule {
+  id         String          @id @default(cuid())
+  trainId    String
+  train      Train           @relation(fields: [trainId], references: [id], onDelete: Cascade)
+  routeId    String
+  route      TrainRoute      @relation(fields: [routeId], references: [id])
+  calendarId String
+  calendar   ServiceCalendar @relation(fields: [calendarId], references: [id])
+  sourceId   String
+  source     DataSource      @relation(fields: [sourceId], references: [id])
+  version    Int
+  startsOn   DateTime        @db.Date
+  endsOn     DateTime        @db.Date
+  status     ScheduleStatus  @default(DRAFT)
+  note       String          @default("")
+  createdAt  DateTime        @default(now())
+  events     ServiceEvent[]
+  notices    ChangeNotice[]
+
+  @@unique([trainId, version])
+  @@index([status, startsOn, endsOn])
+}
+
+model ServiceEvent {
+  id           String      @id @default(cuid())
+  scheduleId   String
+  schedule     Schedule    @relation(fields: [scheduleId], references: [id], onDelete: Cascade)
+  serviceDay   DateTime    @db.Date
+  delayMinutes Int         @default(0)
+  canceled     Boolean     @default(false)
+  message      String      @default("")
+  sourceId     String?
+  source       DataSource? @relation(fields: [sourceId], references: [id])
+  updatedAt    DateTime    @updatedAt
+
+  @@unique([scheduleId, serviceDay])
+}
+
+model ChangeNotice {
+  id          String     @id @default(cuid())
+  title       String
+  description String
+  kind        ChangeKind @default(INFO)
+  trainId     String?
+  train       Train?     @relation(fields: [trainId], references: [id])
+  stationId   String?
+  station     Station?   @relation(fields: [stationId], references: [id])
+  scheduleId  String?
+  schedule    Schedule?  @relation(fields: [scheduleId], references: [id])
+  oldText     String?
+  newText     String?
+  sourceUrl   String?
+  verified    Boolean    @default(false)
+  startsOn    DateTime?  @db.Date
+  endsOn      DateTime?  @db.Date
+  active      Boolean    @default(true)
+  publishedAt DateTime   @default(now())
+}
+
+model User {
+  id                String             @id @default(cuid())
+  email             String             @unique
+  name              String
+  passwordHash      String
+  role              Role               @default(USER)
+  emailVerifiedAt   DateTime?
+  createdAt         DateTime           @default(now())
+  favorites         Favorite[]
+  sessions          AuthSession[]
+  notifications     UserNotification[]
+  emailVerification EmailVerification?
+}
+
+model EmailVerification {
+  userId            String   @id
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  codeHash          String
+  expiresAt         DateTime
+  attempts          Int      @default(0)
+  resendAvailableAt DateTime
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@index([expiresAt])
+}
+
+model Favorite {
+  id                   String             @id @default(cuid())
+  userId               String
+  user                 User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  originId             String
+  origin               Station            @relation("FavoriteOrigin", fields: [originId], references: [id])
+  destinationId        String
+  destination          Station            @relation("FavoriteDestination", fields: [destinationId], references: [id])
+  label                String             @default("")
+  notificationsEnabled Boolean            @default(true)
+  notifications        UserNotification[]
+  createdAt            DateTime           @default(now())
+
+  @@unique([userId, originId, destinationId])
+}
+
+model ImportLog {
+  id        String   @id @default(cuid())
+  filename  String
+  records   Int
+  status    String
+  summary   String
+  createdAt DateTime @default(now())
+}
+
+model DelaySnapshot {
+  sourceUpdatedAt DateTime @id
+  firstSeenAt     DateTime @default(now())
+  lastSeenAt      DateTime @default(now())
+  records         Json
+}
+
+model DelayPoll {
+  collectedAt     DateTime  @id @default(now())
+  sourceUpdatedAt DateTime?
+  available       Boolean
+  fresh           Boolean
+
+  @@index([collectedAt])
+}
+
+model AuthSession {
+  tokenHash String   @id
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model AuthRateLimit {
+  key     String   @id
+  count   Int
+  resetAt DateTime
+
+  @@index([resetAt])
+}
+
+model UserNotification {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  favoriteId  String
+  favorite    Favorite  @relation(fields: [favoriteId], references: [id], onDelete: Cascade)
+  fingerprint String
+  payload     Json
+  readAt      DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@unique([favoriteId, fingerprint])
+  @@index([userId, createdAt])
+}
